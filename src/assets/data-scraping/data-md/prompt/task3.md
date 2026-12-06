@@ -1,0 +1,9 @@
+terdapat revisi pada tampilan website ini
+
+bagian ini "Total Full Data :" di file C:\Users\haibara\Documents\Project\formasi-cpns-project\src\pages\HalamanDaftarFormasi.tsx buat full total nya yang ada di masing masing file json C:\Users\haibara\Documents\Project\formasi-cpns-project\src\assets\data-scraping\data-formasi jadi itu kan udah di cut disabilitas nah keternagan full data itu total di file .json nya, biar bisa ke tracking data apakah ada data terbaru
+
+bagian filter Jenis formasi sekarang pakai <select multiple> yang kotak gitu jadi bisa pilih lebih dari 1 kalau pilih semua tercentang semua tercentang
+
+bagian filter Instansi  sekarang pakai multi select yang kayak Lokasi formasi (multi select(bisa di search)(untuk fitur filter kategori ini yaitu multi select dan bisa search atau cari, kemudian untuk serach nya bisa lewat kata tengah nya misal keuangan muncul yang ada kata keuangan ntah ditengah kata atau diawal) (kamu kelompokan dulu ada berapa kategori instansi, tidak di hardcode tapi ambil nya pakai fungsi jadi kalau ada data baru auto / gampang sesuaikan nya) (kalau select sudah di pilih jangan masukan di list multi select search lagi, biar ga bingungin)(ini besar kecil nya huruf ga ngaruh ya tetep bisa search saya ga tau gmn kamu nge handle nya merubah data di .json, jadi besar atau kecil semua atau manipulasi user input nya biar bisa search intinya ga ngaruh mau user input besar kecil)(kata nya kayak silang kecil gitu biar bisa di tambah kurangin))
+
+bagian filter Rentang penghasilan input nya pakai format angka misal 8 juta jadi 8.000.000 jadi enak kebaca input nya tambahin lagi aja fungsi nya di utils untuk bagian format angka nya
