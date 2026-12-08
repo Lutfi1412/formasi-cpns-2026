@@ -1,5 +1,5 @@
 {
-  "total": 342,
+  "total": 373,
   "data": [
     {
       "id": "2256368b-082f-4bd9-8cee-844f9ba57b61",
@@ -678,11 +678,11 @@
       "is_butuh_str": null,
       "persyaratan": [
         {
-          "nama": "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+          "nama": "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
           "wajib": 1
         },
         {
-          "nama": "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+          "nama": "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
           "wajib": 1
         }
       ]
@@ -9952,11 +9952,11 @@
           "wajib": 1
         },
         {
-          "nama": "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+          "nama": "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
           "wajib": 1
         },
         {
-          "nama": "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+          "nama": "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
           "wajib": 1
         },
         {
@@ -11512,6 +11512,1172 @@
         {
           "nama": "Surat persetujuan secara tertulis untuk mengikuti seleksi yang ditandatangani oleh ketua yayasan bagi pelamar dengan status guru non ASN yang bekerja pada satuan pendidikan yang diselenggarakan oleh masyarakat.",
           "wajib": 0
+        },
+        {
+          "nama": "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+          "wajib": 1
+        },
+        {
+          "nama": "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+          "wajib": 1
+        }
+      ]
+    },
+    {
+      "id": "08e8e0e8-d77f-4d23-b2a8-2897f2275c59",
+      "event_id": "01a1f6d0-b9de-7098-8ffc-ea929f5ad285",
+      "nama_event": "Seleksi CASN Nasional 2026",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "jenis_pengadaan": "CPNS",
+      "jenis_formasi": "PENYANDANG DISABILITAS",
+      "periode": 1,
+      "jabatan_kode": "JP4291044",
+      "nama_jabatan": "PENELAAH TEKNIS KEBIJAKAN",
+      "nama_pendidikan": "D-IV ILMU KOMUNIKASI | D-IV HUBUNGAN MASYARAKAT | D-IV PENYIARAN | D-IV PENGELOLAAN ARSIP DAN REKAMAN INFORMASI | D-IV MANAJEMEN REKOD DAN ARSIP | D-IV MANAJEMEN KEUANGAN SEKTOR PUBLIK | D-IV ILMU HUBUNGAN MASYARAKAT | D-IV KEUANGAN PUBLIK | D-IV MANAJEMEN SUMBER DAYA MANUSIA SEKTOR PUBLIK | D-IV AKUNTANSI | D-IV KEARSIPAN | D-IV JURNALISTIK | D-IV MANAJEMEN KOMUNIKASI | D-IV AKUNTANSI PERPAJAKAN | D-IV KOMUNIKASI | D-IV KEBIJAKAN DAN MANAJEMEN PAJAK | D-IV TEKNOLOGI REKAYASA KOMPUTER | D-IV KEARSIPAN DIGITAL | D-IV LAYANAN PUBLIK | D-IV MANAJEMEN KONTRAK PEMERINTAH | D-IV TEKNOLOGI REKAYASA JARINGAN | D-IV KEARSIPAN DAN INFORMASI DIGITAL | S-1 KEBIJAKAN PUBLIK | S-1 ILMU STATISTIK | S-1 ILMU MANAJEMEN | S-1 ILMU INFORMATIKA | S-1 KOMUNIKASI DAN PENGEMBANGAN MASYARAKAT | S-1 AKUNTANSI MANAJERIAL | S-1 ILMU KOMUNIKASI BIDANG ILMU HUMAS | S-1 ADMINISTRASI NEGARA | S-1 TEKNIK INFORMATIKA | S-1 AKUNTANSI | S-1 TEKNIK KOMPUTER | S-1 ILMU KOMPUTASI | S-1 KOMUNIKASI PUBLIK | S-1 MANAJEMEN | S-1 SAINS KOMPUTASI | D-IV AKUNTANSI SEKTOR PUBLIK | D-IV ANALIS KEUANGAN | S-1 HUBUNGAN MASSA | S-1 KEBIJAKAN PENDIDIKAN | S-1 ADMINISTRASI PAJAK | S-1 KOMUNIKASI DAN PENYIARAN | S-1 ILMU INFORMASI | D-IV TEKNOLOGI REKAYASA INTERNET | S-1 TEKNIK SIPIL | S-1 PENDIDIKAN KOMPUTER | S-1 DESAIN KOMUNIKASI VISUAL | S-1 DESAIN KOMUNIKASI | S-1 ADMINISTRASI | S-1 ILMU ADMINISTRASI PUBLIK | S-1 ILMU ADMINISTRASI NEGARA | S-1 ADMINISTRASI KOMUNIKASI | S-1 ADMINISTRASI PUBLISISTIK/JURNALISTIK | S-1 PSIKOLOGI | S-1 ILMU KOMPUTER | S-1 STATISTIKA TERAPAN | S-1 ILMU KOMUNIKASI | S-1 KOMUNIKASI JURNALISTIK | S-1 KOMUNIKASI HUMAS | S-1 KOMUNIKASI PUBLISISTIK | S-1 KOMUNIKASI MASSA | S-1 PUBLISISTIK KEHUMASAN | S-1 KEARSIPAN | S-1 TEKNOLOGI INFORMASI | S-1 ILMU KOMUNIKASI/HUBUNGAN MASYARAKAT | S-1 HUBUNGAN INTERNASIONAL | S-1 AGROTEKNOLOGI | S-1 INFORMATIKA | S-1 STUDI PEMBANGUNAN | S-1 PUBLIC RELATION | S-1 ILMU AKTUARIA | S-1 ILMU STATISTIKA | S-1 PENYIARAN | S-1 ILMU KOMUNIKASI BIDANG ILMU JURNALISTIK | S-1 SAINS DATA | S-1 SAINS INFORMASI | S-1 STUDI PEMERINTAHAN | S-1 SAINS AKTUARIA | S-1 ADMINISTRASI PUBLIK | S-1 ILMU KOMUNIKASI JURNALISTIK | S-1 ILMU PEMERINTAHAN | S-1 MANAJEMEN DAN KEBIJAKAN PUBLIK | D-IV KOMUNIKASI HUBUNGAN MASYARAKAT",
+      "pendidikan_relevan": [
+        "S-1 PSIKOLOGI"
+      ],
+      "lokasi_formasi": "173 | SMA Unggul Garuda Mempawah, Provinsi Kalimantan Barat | Subbagian Tata Usaha",
+      "is_disabilitas": "1",
+      "jumlah": 1,
+      "usia_min": 18,
+      "usia_max": 35,
+      "jobdesc": "Melaksanakan penelaahan, analisis, pengkajian teknis, serta penyusunan bahan rekomendasi kebijakan dan tata kelola penyelenggaraan pendidikan unggulan, program akademik, pembinaan asrama, dan kemitraan pada SMA Unggul Garuda Baru.",
+      "penghasilan_min": 9880850,
+      "penghasilan_max": 11670350,
+      "is_butuh_str": null,
+      "persyaratan": [
+        {
+          "nama": "Hasil pindai (scan) dokumen asli sertifikat kemampuan bahasa Inggris berupa IELTS (International English Language Testing System), TOEFL iBT (Internet-Based Test), PTE Academic (Pearson Test of English Academic), atau TOEFL ITP (Institutional Testing Program), baik hasil Official Test maupun Prediction Test, yang diterbitkan oleh lembaga pendidikan dan/atau lembaga pelatihan resmi/terdaftar.",
+          "wajib": 1
+        },
+        {
+          "nama": "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+          "wajib": 1
+        },
+        {
+          "nama": "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+          "wajib": 1
+        }
+      ]
+    },
+    {
+      "id": "187b4e1b-b0ea-4c37-9fd3-52ad7d3cef2c",
+      "event_id": "01a1f6d0-b9de-7098-8ffc-ea929f5ad285",
+      "nama_event": "Seleksi CASN Nasional 2026",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "jenis_pengadaan": "CPNS",
+      "jenis_formasi": "LULUSAN TERBAIK",
+      "periode": 1,
+      "jabatan_kode": "JP4291044",
+      "nama_jabatan": "PENELAAH TEKNIS KEBIJAKAN",
+      "nama_pendidikan": "D-IV ILMU KOMUNIKASI | D-IV HUBUNGAN MASYARAKAT | D-IV PENYIARAN | D-IV PENGELOLAAN ARSIP DAN REKAMAN INFORMASI | D-IV MANAJEMEN REKOD DAN ARSIP | D-IV MANAJEMEN KEUANGAN SEKTOR PUBLIK | D-IV ILMU HUBUNGAN MASYARAKAT | D-IV KEUANGAN PUBLIK | D-IV MANAJEMEN SUMBER DAYA MANUSIA SEKTOR PUBLIK | D-IV AKUNTANSI | D-IV KEARSIPAN | D-IV JURNALISTIK | D-IV MANAJEMEN KOMUNIKASI | D-IV AKUNTANSI PERPAJAKAN | D-IV KOMUNIKASI | D-IV KEBIJAKAN DAN MANAJEMEN PAJAK | D-IV TEKNOLOGI REKAYASA KOMPUTER | D-IV KEARSIPAN DIGITAL | D-IV LAYANAN PUBLIK | D-IV MANAJEMEN KONTRAK PEMERINTAH | D-IV TEKNOLOGI REKAYASA JARINGAN | D-IV KEARSIPAN DAN INFORMASI DIGITAL | S-1 KEBIJAKAN PUBLIK | S-1 ILMU STATISTIK | S-1 ILMU MANAJEMEN | S-1 ILMU INFORMATIKA | S-1 KOMUNIKASI DAN PENGEMBANGAN MASYARAKAT | S-1 AKUNTANSI MANAJERIAL | S-1 ILMU KOMUNIKASI BIDANG ILMU HUMAS | S-1 ADMINISTRASI NEGARA | S-1 TEKNIK INFORMATIKA | S-1 AKUNTANSI | S-1 TEKNIK KOMPUTER | S-1 ILMU KOMPUTASI | S-1 KOMUNIKASI PUBLIK | S-1 MANAJEMEN | S-1 SAINS KOMPUTASI | D-IV AKUNTANSI SEKTOR PUBLIK | D-IV ANALIS KEUANGAN | S-1 HUBUNGAN MASSA | S-1 KEBIJAKAN PENDIDIKAN | S-1 ADMINISTRASI PAJAK | S-1 KOMUNIKASI DAN PENYIARAN | S-1 ILMU INFORMASI | D-IV TEKNOLOGI REKAYASA INTERNET | S-1 TEKNIK SIPIL | S-1 PENDIDIKAN KOMPUTER | S-1 DESAIN KOMUNIKASI VISUAL | S-1 DESAIN KOMUNIKASI | S-1 ADMINISTRASI | S-1 ILMU ADMINISTRASI PUBLIK | S-1 ILMU ADMINISTRASI NEGARA | S-1 ADMINISTRASI KOMUNIKASI | S-1 ADMINISTRASI PUBLISISTIK/JURNALISTIK | S-1 PSIKOLOGI | S-1 ILMU KOMPUTER | S-1 STATISTIKA TERAPAN | S-1 ILMU KOMUNIKASI | S-1 KOMUNIKASI JURNALISTIK | S-1 KOMUNIKASI HUMAS | S-1 KOMUNIKASI PUBLISISTIK | S-1 KOMUNIKASI MASSA | S-1 PUBLISISTIK KEHUMASAN | S-1 KEARSIPAN | S-1 TEKNOLOGI INFORMASI | S-1 ILMU KOMUNIKASI/HUBUNGAN MASYARAKAT | S-1 HUBUNGAN INTERNASIONAL | S-1 AGROTEKNOLOGI | S-1 INFORMATIKA | S-1 STUDI PEMBANGUNAN | S-1 PUBLIC RELATION | S-1 ILMU AKTUARIA | S-1 ILMU STATISTIKA | S-1 PENYIARAN | S-1 ILMU KOMUNIKASI BIDANG ILMU JURNALISTIK | S-1 SAINS DATA | S-1 SAINS INFORMASI | S-1 STUDI PEMERINTAHAN | S-1 SAINS AKTUARIA | S-1 ADMINISTRASI PUBLIK | S-1 ILMU KOMUNIKASI JURNALISTIK | S-1 ILMU PEMERINTAHAN | S-1 MANAJEMEN DAN KEBIJAKAN PUBLIK | D-IV KOMUNIKASI HUBUNGAN MASYARAKAT",
+      "pendidikan_relevan": [
+        "S-1 PSIKOLOGI"
+      ],
+      "lokasi_formasi": "173 | SMA Unggul Garuda Mempawah, Provinsi Kalimantan Barat | Subbagian Tata Usaha",
+      "is_disabilitas": "0",
+      "jumlah": 1,
+      "usia_min": 18,
+      "usia_max": 35,
+      "jobdesc": "Melaksanakan penelaahan, analisis, pengkajian teknis, serta penyusunan bahan rekomendasi kebijakan dan tata kelola penyelenggaraan pendidikan unggulan, program akademik, pembinaan asrama, dan kemitraan pada SMA Unggul Garuda Baru.",
+      "penghasilan_min": 9880850,
+      "penghasilan_max": 11670350,
+      "is_butuh_str": null,
+      "persyaratan": [
+        {
+          "nama": "Hasil pindai (scan) dokumen asli sertifikat kemampuan bahasa Inggris berupa IELTS (International English Language Testing System), TOEFL iBT (Internet-Based Test), PTE Academic (Pearson Test of English Academic), atau TOEFL ITP (Institutional Testing Program), baik hasil Official Test maupun Prediction Test, yang diterbitkan oleh lembaga pendidikan dan/atau lembaga pelatihan resmi/terdaftar.",
+          "wajib": 1
+        },
+        {
+          "nama": "<b>Bukti predikat lulusan terbaik (cum laude)</b>; dan <b>Bukti akreditasi</b> perguruan tinggi <b>dan</b> program studi masing-masing <b>A/Unggul</b> pada saat tanggal kelulusan dari PDDikti/BAN-PT/LAM. Seluruh dokumen digabung dalam 1 (satu) file pdf.",
+          "wajib": 1
+        },
+        {
+          "nama": "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+          "wajib": 1
+        },
+        {
+          "nama": "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+          "wajib": 1
+        }
+      ]
+    },
+    {
+      "id": "18a3a03d-3461-48ed-95bf-c56b07b86c5f",
+      "event_id": "01a1f6d0-b9de-7098-8ffc-ea929f5ad285",
+      "nama_event": "Seleksi CASN Nasional 2026",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "jenis_pengadaan": "CPNS",
+      "jenis_formasi": "UMUM",
+      "periode": 1,
+      "jabatan_kode": "JF0008014",
+      "nama_jabatan": "Analis Sumber Daya Manusia Aparatur Ahli Pertama",
+      "nama_pendidikan": "D-IV MANAJEMEN | D-IV PSIKOLOGI | D-IV KEBIJAKAN PUBLIK | D-IV ADMINISTRASI PUBLIK | D-IV MANAJEMEN SUMBER DAYA MANUSIA | S-1 TEKNOLOGI INFORMATIKA | S-1 KEBIJAKAN PUBLIK | S-1 ADMINISTRASI NEGARA | S-1 MANAJEMEN ADMINISTRASI PERKANTORAN | S-1 PSIKOLOGI | S-1 PENGEMBANGAN SUMBER DAYA MANUSIA | S-1 ADMINISTRASI PUBLIK",
+      "pendidikan_relevan": [
+        "S-1 PSIKOLOGI"
+      ],
+      "lokasi_formasi": "4285 | Universitas Bengkulu | Biro Perencanaan, Keuangan, dan Umum | Bagian Umum",
+      "is_disabilitas": "0",
+      "jumlah": 1,
+      "usia_min": 18,
+      "usia_max": 35,
+      "jobdesc": "Melakukan pengelolaan sistem Sumber Daya Manusia (SDM) Aparatur melalui kegiatan perumusan, analisis, evaluasi, pengembangan, asistensi, konsultasi dan penyusunan saran kebijakan dalam konteks kebutuhan serta kepentingan terbaik organisasi sesuai dengan peraturan perundang-undangan dan praktik SDM professional mutakhir",
+      "penghasilan_min": 2785700,
+      "penghasilan_max": 7380850,
+      "is_butuh_str": null,
+      "persyaratan": [
+        {
+          "nama": "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+          "wajib": 1
+        },
+        {
+          "nama": "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+          "wajib": 1
+        }
+      ]
+    },
+    {
+      "id": "1a5ebfe2-bdc7-4e53-a972-3d4d008f79df",
+      "event_id": "01a1f6d0-b9de-7098-8ffc-ea929f5ad285",
+      "nama_event": "Seleksi CASN Nasional 2026",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "jenis_pengadaan": "CPNS",
+      "jenis_formasi": "UMUM",
+      "periode": 1,
+      "jabatan_kode": "JP4291044",
+      "nama_jabatan": "PENELAAH TEKNIS KEBIJAKAN",
+      "nama_pendidikan": "D-IV ILMU KOMUNIKASI | D-IV HUBUNGAN MASYARAKAT | D-IV PENYIARAN | D-IV PENGELOLAAN ARSIP DAN REKAMAN INFORMASI | D-IV MANAJEMEN REKOD DAN ARSIP | D-IV MANAJEMEN KEUANGAN SEKTOR PUBLIK | D-IV ILMU HUBUNGAN MASYARAKAT | D-IV KEUANGAN PUBLIK | D-IV MANAJEMEN SUMBER DAYA MANUSIA SEKTOR PUBLIK | D-IV AKUNTANSI | D-IV KEARSIPAN | D-IV JURNALISTIK | D-IV MANAJEMEN KOMUNIKASI | D-IV AKUNTANSI PERPAJAKAN | D-IV KOMUNIKASI | D-IV KEBIJAKAN DAN MANAJEMEN PAJAK | D-IV TEKNOLOGI REKAYASA KOMPUTER | D-IV KEARSIPAN DIGITAL | D-IV LAYANAN PUBLIK | D-IV MANAJEMEN KONTRAK PEMERINTAH | D-IV TEKNOLOGI REKAYASA JARINGAN | D-IV KEARSIPAN DAN INFORMASI DIGITAL | S-1 KEBIJAKAN PUBLIK | S-1 ILMU STATISTIK | S-1 ILMU MANAJEMEN | S-1 ILMU INFORMATIKA | S-1 KOMUNIKASI DAN PENGEMBANGAN MASYARAKAT | S-1 AKUNTANSI MANAJERIAL | S-1 ILMU KOMUNIKASI BIDANG ILMU HUMAS | S-1 ADMINISTRASI NEGARA | S-1 TEKNIK INFORMATIKA | S-1 AKUNTANSI | S-1 TEKNIK KOMPUTER | S-1 ILMU KOMPUTASI | S-1 KOMUNIKASI PUBLIK | S-1 MANAJEMEN | S-1 SAINS KOMPUTASI | D-IV AKUNTANSI SEKTOR PUBLIK | D-IV ANALIS KEUANGAN | S-1 HUBUNGAN MASSA | S-1 KEBIJAKAN PENDIDIKAN | S-1 ADMINISTRASI PAJAK | S-1 KOMUNIKASI DAN PENYIARAN | S-1 ILMU INFORMASI | D-IV TEKNOLOGI REKAYASA INTERNET | S-1 TEKNIK SIPIL | S-1 PENDIDIKAN KOMPUTER | S-1 DESAIN KOMUNIKASI VISUAL | S-1 DESAIN KOMUNIKASI | S-1 ADMINISTRASI | S-1 ILMU ADMINISTRASI PUBLIK | S-1 ILMU ADMINISTRASI NEGARA | S-1 ADMINISTRASI KOMUNIKASI | S-1 ADMINISTRASI PUBLISISTIK/JURNALISTIK | S-1 PSIKOLOGI | S-1 ILMU KOMPUTER | S-1 STATISTIKA TERAPAN | S-1 ILMU KOMUNIKASI | S-1 KOMUNIKASI JURNALISTIK | S-1 KOMUNIKASI HUMAS | S-1 KOMUNIKASI PUBLISISTIK | S-1 KOMUNIKASI MASSA | S-1 PUBLISISTIK KEHUMASAN | S-1 KEARSIPAN | S-1 TEKNOLOGI INFORMASI | S-1 ILMU KOMUNIKASI/HUBUNGAN MASYARAKAT | S-1 HUBUNGAN INTERNASIONAL | S-1 AGROTEKNOLOGI | S-1 INFORMATIKA | S-1 STUDI PEMBANGUNAN | S-1 PUBLIC RELATION | S-1 ILMU AKTUARIA | S-1 ILMU STATISTIKA | S-1 PENYIARAN | S-1 ILMU KOMUNIKASI BIDANG ILMU JURNALISTIK | S-1 SAINS DATA | S-1 SAINS INFORMASI | S-1 STUDI PEMERINTAHAN | S-1 SAINS AKTUARIA | S-1 ADMINISTRASI PUBLIK | S-1 ILMU KOMUNIKASI JURNALISTIK | S-1 ILMU PEMERINTAHAN | S-1 MANAJEMEN DAN KEBIJAKAN PUBLIK | D-IV KOMUNIKASI HUBUNGAN MASYARAKAT",
+      "pendidikan_relevan": [
+        "S-1 PSIKOLOGI"
+      ],
+      "lokasi_formasi": "173 | SMA Unggul Garuda Mempawah, Provinsi Kalimantan Barat | Subbagian Tata Usaha",
+      "is_disabilitas": "0",
+      "jumlah": 9,
+      "usia_min": 18,
+      "usia_max": 35,
+      "jobdesc": "Melaksanakan penelaahan, analisis, pengkajian teknis, serta penyusunan bahan rekomendasi kebijakan dan tata kelola penyelenggaraan pendidikan unggulan, program akademik, pembinaan asrama, dan kemitraan pada SMA Unggul Garuda Baru.",
+      "penghasilan_min": 9880850,
+      "penghasilan_max": 11670350,
+      "is_butuh_str": null,
+      "persyaratan": [
+        {
+          "nama": "Hasil pindai (scan) dokumen asli sertifikat kemampuan bahasa Inggris berupa IELTS (International English Language Testing System), TOEFL iBT (Internet-Based Test), PTE Academic (Pearson Test of English Academic), atau TOEFL ITP (Institutional Testing Program), baik hasil Official Test maupun Prediction Test, yang diterbitkan oleh lembaga pendidikan dan/atau lembaga pelatihan resmi/terdaftar.",
+          "wajib": 1
+        },
+        {
+          "nama": "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+          "wajib": 1
+        },
+        {
+          "nama": "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+          "wajib": 1
+        }
+      ]
+    },
+    {
+      "id": "25711de7-ed05-47e8-bce4-36af65f69365",
+      "event_id": "01a1f6d0-b9de-7098-8ffc-ea929f5ad285",
+      "nama_event": "Seleksi CASN Nasional 2026",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "jenis_pengadaan": "CPNS",
+      "jenis_formasi": "UMUM",
+      "periode": 1,
+      "jabatan_kode": "JP4291044",
+      "nama_jabatan": "PENELAAH TEKNIS KEBIJAKAN",
+      "nama_pendidikan": "D-IV ILMU KOMUNIKASI | D-IV HUBUNGAN MASYARAKAT | D-IV PENYIARAN | D-IV PENGELOLAAN ARSIP DAN REKAMAN INFORMASI | D-IV MANAJEMEN REKOD DAN ARSIP | D-IV MANAJEMEN KEUANGAN SEKTOR PUBLIK | D-IV ILMU HUBUNGAN MASYARAKAT | D-IV KEUANGAN PUBLIK | D-IV MANAJEMEN SUMBER DAYA MANUSIA SEKTOR PUBLIK | D-IV AKUNTANSI | D-IV KEARSIPAN | D-IV JURNALISTIK | D-IV MANAJEMEN KOMUNIKASI | D-IV AKUNTANSI PERPAJAKAN | D-IV KOMUNIKASI | D-IV KEBIJAKAN DAN MANAJEMEN PAJAK | D-IV TEKNOLOGI REKAYASA KOMPUTER | D-IV KEARSIPAN DIGITAL | D-IV LAYANAN PUBLIK | D-IV MANAJEMEN KONTRAK PEMERINTAH | D-IV TEKNOLOGI REKAYASA JARINGAN | D-IV KEARSIPAN DAN INFORMASI DIGITAL | S-1 KEBIJAKAN PUBLIK | S-1 ILMU STATISTIK | S-1 ILMU MANAJEMEN | S-1 ILMU INFORMATIKA | S-1 KOMUNIKASI DAN PENGEMBANGAN MASYARAKAT | S-1 AKUNTANSI MANAJERIAL | S-1 ILMU KOMUNIKASI BIDANG ILMU HUMAS | S-1 ADMINISTRASI NEGARA | S-1 TEKNIK INFORMATIKA | S-1 AKUNTANSI | S-1 TEKNIK KOMPUTER | S-1 ILMU KOMPUTASI | S-1 KOMUNIKASI PUBLIK | S-1 MANAJEMEN | S-1 SAINS KOMPUTASI | D-IV AKUNTANSI SEKTOR PUBLIK | D-IV ANALIS KEUANGAN | S-1 HUBUNGAN MASSA | S-1 KEBIJAKAN PENDIDIKAN | S-1 ADMINISTRASI PAJAK | S-1 KOMUNIKASI DAN PENYIARAN | S-1 ILMU INFORMASI | D-IV TEKNOLOGI REKAYASA INTERNET | S-1 TEKNIK SIPIL | S-1 PENDIDIKAN KOMPUTER | S-1 DESAIN KOMUNIKASI VISUAL | S-1 DESAIN KOMUNIKASI | S-1 ADMINISTRASI | S-1 ILMU ADMINISTRASI PUBLIK | S-1 ILMU ADMINISTRASI NEGARA | S-1 ADMINISTRASI KOMUNIKASI | S-1 ADMINISTRASI PUBLISISTIK/JURNALISTIK | S-1 PSIKOLOGI | S-1 ILMU KOMPUTER | S-1 STATISTIKA TERAPAN | S-1 ILMU KOMUNIKASI | S-1 KOMUNIKASI JURNALISTIK | S-1 KOMUNIKASI HUMAS | S-1 KOMUNIKASI PUBLISISTIK | S-1 KOMUNIKASI MASSA | S-1 PUBLISISTIK KEHUMASAN | S-1 KEARSIPAN | S-1 TEKNOLOGI INFORMASI | S-1 ILMU KOMUNIKASI/HUBUNGAN MASYARAKAT | S-1 HUBUNGAN INTERNASIONAL | S-1 AGROTEKNOLOGI | S-1 INFORMATIKA | S-1 STUDI PEMBANGUNAN | S-1 PUBLIC RELATION | S-1 ILMU AKTUARIA | S-1 ILMU STATISTIKA | S-1 PENYIARAN | S-1 ILMU KOMUNIKASI BIDANG ILMU JURNALISTIK | S-1 SAINS DATA | S-1 SAINS INFORMASI | S-1 STUDI PEMERINTAHAN | S-1 SAINS AKTUARIA | S-1 ADMINISTRASI PUBLIK | S-1 ILMU KOMUNIKASI JURNALISTIK | S-1 ILMU PEMERINTAHAN | S-1 MANAJEMEN DAN KEBIJAKAN PUBLIK | D-IV KOMUNIKASI HUBUNGAN MASYARAKAT",
+      "pendidikan_relevan": [
+        "S-1 PSIKOLOGI"
+      ],
+      "lokasi_formasi": "171 | SMA Unggul Garuda Manokwari, Provinsi Papua Barat | Subbagian Tata Usaha",
+      "is_disabilitas": "0",
+      "jumlah": 9,
+      "usia_min": 18,
+      "usia_max": 35,
+      "jobdesc": "Melaksanakan penelaahan, analisis, pengkajian teknis, serta penyusunan bahan rekomendasi kebijakan dan tata kelola penyelenggaraan pendidikan unggulan, program akademik, pembinaan asrama, dan kemitraan pada SMA Unggul Garuda Baru.",
+      "penghasilan_min": 9880850,
+      "penghasilan_max": 11670350,
+      "is_butuh_str": null,
+      "persyaratan": [
+        {
+          "nama": "Hasil pindai (scan) dokumen asli sertifikat kemampuan bahasa Inggris berupa IELTS (International English Language Testing System), TOEFL iBT (Internet-Based Test), PTE Academic (Pearson Test of English Academic), atau TOEFL ITP (Institutional Testing Program), baik hasil Official Test maupun Prediction Test, yang diterbitkan oleh lembaga pendidikan dan/atau lembaga pelatihan resmi/terdaftar.",
+          "wajib": 1
+        },
+        {
+          "nama": "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+          "wajib": 1
+        },
+        {
+          "nama": "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+          "wajib": 1
+        }
+      ]
+    },
+    {
+      "id": "2657dbc3-7fac-4f8a-80c9-95e7ae5abdd0",
+      "event_id": "01a1f6d0-b9de-7098-8ffc-ea929f5ad285",
+      "nama_event": "Seleksi CASN Nasional 2026",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "jenis_pengadaan": "CPNS",
+      "jenis_formasi": "LULUSAN TERBAIK",
+      "periode": 1,
+      "jabatan_kode": "JP4291044",
+      "nama_jabatan": "PENELAAH TEKNIS KEBIJAKAN",
+      "nama_pendidikan": "D-IV ILMU KOMUNIKASI | D-IV HUBUNGAN MASYARAKAT | D-IV PENYIARAN | D-IV PENGELOLAAN ARSIP DAN REKAMAN INFORMASI | D-IV MANAJEMEN REKOD DAN ARSIP | D-IV MANAJEMEN KEUANGAN SEKTOR PUBLIK | D-IV ILMU HUBUNGAN MASYARAKAT | D-IV KEUANGAN PUBLIK | D-IV MANAJEMEN SUMBER DAYA MANUSIA SEKTOR PUBLIK | D-IV AKUNTANSI | D-IV KEARSIPAN | D-IV JURNALISTIK | D-IV MANAJEMEN KOMUNIKASI | D-IV AKUNTANSI PERPAJAKAN | D-IV KOMUNIKASI | D-IV KEBIJAKAN DAN MANAJEMEN PAJAK | D-IV TEKNOLOGI REKAYASA KOMPUTER | D-IV KEARSIPAN DIGITAL | D-IV LAYANAN PUBLIK | D-IV MANAJEMEN KONTRAK PEMERINTAH | D-IV TEKNOLOGI REKAYASA JARINGAN | D-IV KEARSIPAN DAN INFORMASI DIGITAL | S-1 KEBIJAKAN PUBLIK | S-1 ILMU STATISTIK | S-1 ILMU MANAJEMEN | S-1 ILMU INFORMATIKA | S-1 KOMUNIKASI DAN PENGEMBANGAN MASYARAKAT | S-1 AKUNTANSI MANAJERIAL | S-1 ILMU KOMUNIKASI BIDANG ILMU HUMAS | S-1 ADMINISTRASI NEGARA | S-1 TEKNIK INFORMATIKA | S-1 AKUNTANSI | S-1 TEKNIK KOMPUTER | S-1 ILMU KOMPUTASI | S-1 KOMUNIKASI PUBLIK | S-1 MANAJEMEN | S-1 SAINS KOMPUTASI | D-IV AKUNTANSI SEKTOR PUBLIK | D-IV ANALIS KEUANGAN | S-1 HUBUNGAN MASSA | S-1 KEBIJAKAN PENDIDIKAN | S-1 ADMINISTRASI PAJAK | S-1 KOMUNIKASI DAN PENYIARAN | S-1 ILMU INFORMASI | D-IV TEKNOLOGI REKAYASA INTERNET | S-1 TEKNIK SIPIL | S-1 PENDIDIKAN KOMPUTER | S-1 DESAIN KOMUNIKASI VISUAL | S-1 DESAIN KOMUNIKASI | S-1 ADMINISTRASI | S-1 ILMU ADMINISTRASI PUBLIK | S-1 ILMU ADMINISTRASI NEGARA | S-1 ADMINISTRASI KOMUNIKASI | S-1 ADMINISTRASI PUBLISISTIK/JURNALISTIK | S-1 PSIKOLOGI | S-1 ILMU KOMPUTER | S-1 STATISTIKA TERAPAN | S-1 ILMU KOMUNIKASI | S-1 KOMUNIKASI JURNALISTIK | S-1 KOMUNIKASI HUMAS | S-1 KOMUNIKASI PUBLISISTIK | S-1 KOMUNIKASI MASSA | S-1 PUBLISISTIK KEHUMASAN | S-1 KEARSIPAN | S-1 TEKNOLOGI INFORMASI | S-1 ILMU KOMUNIKASI/HUBUNGAN MASYARAKAT | S-1 HUBUNGAN INTERNASIONAL | S-1 AGROTEKNOLOGI | S-1 INFORMATIKA | S-1 STUDI PEMBANGUNAN | S-1 PUBLIC RELATION | S-1 ILMU AKTUARIA | S-1 ILMU STATISTIKA | S-1 PENYIARAN | S-1 ILMU KOMUNIKASI BIDANG ILMU JURNALISTIK | S-1 SAINS DATA | S-1 SAINS INFORMASI | S-1 STUDI PEMERINTAHAN | S-1 SAINS AKTUARIA | S-1 ADMINISTRASI PUBLIK | S-1 ILMU KOMUNIKASI JURNALISTIK | S-1 ILMU PEMERINTAHAN | S-1 MANAJEMEN DAN KEBIJAKAN PUBLIK | D-IV KOMUNIKASI HUBUNGAN MASYARAKAT",
+      "pendidikan_relevan": [
+        "S-1 PSIKOLOGI"
+      ],
+      "lokasi_formasi": "170 | SMA Unggul Garuda Bulungan, Provinsi Kalimantan Utara | Subbagian Tata Usaha",
+      "is_disabilitas": "0",
+      "jumlah": 1,
+      "usia_min": 18,
+      "usia_max": 35,
+      "jobdesc": "Melaksanakan penelaahan, analisis, pengkajian teknis, serta penyusunan bahan rekomendasi kebijakan dan tata kelola penyelenggaraan pendidikan unggulan, program akademik, pembinaan asrama, dan kemitraan pada SMA Unggul Garuda Baru.",
+      "penghasilan_min": 9880850,
+      "penghasilan_max": 11670350,
+      "is_butuh_str": null,
+      "persyaratan": [
+        {
+          "nama": "Hasil pindai (scan) dokumen asli sertifikat kemampuan bahasa Inggris berupa IELTS (International English Language Testing System), TOEFL iBT (Internet-Based Test), PTE Academic (Pearson Test of English Academic), atau TOEFL ITP (Institutional Testing Program), baik hasil Official Test maupun Prediction Test, yang diterbitkan oleh lembaga pendidikan dan/atau lembaga pelatihan resmi/terdaftar.",
+          "wajib": 1
+        },
+        {
+          "nama": "<b>Bukti predikat lulusan terbaik (cum laude)</b>; dan <b>Bukti akreditasi</b> perguruan tinggi <b>dan</b> program studi masing-masing <b>A/Unggul</b> pada saat tanggal kelulusan dari PDDikti/BAN-PT/LAM. Seluruh dokumen digabung dalam 1 (satu) file pdf.",
+          "wajib": 1
+        },
+        {
+          "nama": "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+          "wajib": 1
+        },
+        {
+          "nama": "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+          "wajib": 1
+        }
+      ]
+    },
+    {
+      "id": "2d315ffc-56e7-4e2b-afc1-2ba9c25914db",
+      "event_id": "01a1f6d0-b9de-7098-8ffc-ea929f5ad285",
+      "nama_event": "Seleksi CASN Nasional 2026",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "jenis_pengadaan": "CPNS",
+      "jenis_formasi": "LULUSAN TERBAIK",
+      "periode": 1,
+      "jabatan_kode": "JP4291044",
+      "nama_jabatan": "PENELAAH TEKNIS KEBIJAKAN",
+      "nama_pendidikan": "D-IV ILMU KOMUNIKASI | D-IV HUBUNGAN MASYARAKAT | D-IV PENYIARAN | D-IV PENGELOLAAN ARSIP DAN REKAMAN INFORMASI | D-IV MANAJEMEN REKOD DAN ARSIP | D-IV MANAJEMEN KEUANGAN SEKTOR PUBLIK | D-IV ILMU HUBUNGAN MASYARAKAT | D-IV KEUANGAN PUBLIK | D-IV MANAJEMEN SUMBER DAYA MANUSIA SEKTOR PUBLIK | D-IV AKUNTANSI | D-IV KEARSIPAN | D-IV JURNALISTIK | D-IV MANAJEMEN KOMUNIKASI | D-IV AKUNTANSI PERPAJAKAN | D-IV KOMUNIKASI | D-IV KEBIJAKAN DAN MANAJEMEN PAJAK | D-IV TEKNOLOGI REKAYASA KOMPUTER | D-IV KEARSIPAN DIGITAL | D-IV LAYANAN PUBLIK | D-IV MANAJEMEN KONTRAK PEMERINTAH | D-IV TEKNOLOGI REKAYASA JARINGAN | D-IV KEARSIPAN DAN INFORMASI DIGITAL | S-1 KEBIJAKAN PUBLIK | S-1 ILMU STATISTIK | S-1 ILMU MANAJEMEN | S-1 ILMU INFORMATIKA | S-1 KOMUNIKASI DAN PENGEMBANGAN MASYARAKAT | S-1 AKUNTANSI MANAJERIAL | S-1 ILMU KOMUNIKASI BIDANG ILMU HUMAS | S-1 ADMINISTRASI NEGARA | S-1 TEKNIK INFORMATIKA | S-1 AKUNTANSI | S-1 TEKNIK KOMPUTER | S-1 ILMU KOMPUTASI | S-1 KOMUNIKASI PUBLIK | S-1 MANAJEMEN | S-1 SAINS KOMPUTASI | D-IV AKUNTANSI SEKTOR PUBLIK | D-IV ANALIS KEUANGAN | S-1 HUBUNGAN MASSA | S-1 KEBIJAKAN PENDIDIKAN | S-1 ADMINISTRASI PAJAK | S-1 KOMUNIKASI DAN PENYIARAN | S-1 ILMU INFORMASI | D-IV TEKNOLOGI REKAYASA INTERNET | S-1 TEKNIK SIPIL | S-1 PENDIDIKAN KOMPUTER | S-1 DESAIN KOMUNIKASI VISUAL | S-1 DESAIN KOMUNIKASI | S-1 ADMINISTRASI | S-1 ILMU ADMINISTRASI PUBLIK | S-1 ILMU ADMINISTRASI NEGARA | S-1 ADMINISTRASI KOMUNIKASI | S-1 ADMINISTRASI PUBLISISTIK/JURNALISTIK | S-1 PSIKOLOGI | S-1 ILMU KOMPUTER | S-1 STATISTIKA TERAPAN | S-1 ILMU KOMUNIKASI | S-1 KOMUNIKASI JURNALISTIK | S-1 KOMUNIKASI HUMAS | S-1 KOMUNIKASI PUBLISISTIK | S-1 KOMUNIKASI MASSA | S-1 PUBLISISTIK KEHUMASAN | S-1 KEARSIPAN | S-1 TEKNOLOGI INFORMASI | S-1 ILMU KOMUNIKASI/HUBUNGAN MASYARAKAT | S-1 HUBUNGAN INTERNASIONAL | S-1 AGROTEKNOLOGI | S-1 INFORMATIKA | S-1 STUDI PEMBANGUNAN | S-1 PUBLIC RELATION | S-1 ILMU AKTUARIA | S-1 ILMU STATISTIKA | S-1 PENYIARAN | S-1 ILMU KOMUNIKASI BIDANG ILMU JURNALISTIK | S-1 SAINS DATA | S-1 SAINS INFORMASI | S-1 STUDI PEMERINTAHAN | S-1 SAINS AKTUARIA | S-1 ADMINISTRASI PUBLIK | S-1 ILMU KOMUNIKASI JURNALISTIK | S-1 ILMU PEMERINTAHAN | S-1 MANAJEMEN DAN KEBIJAKAN PUBLIK | D-IV KOMUNIKASI HUBUNGAN MASYARAKAT",
+      "pendidikan_relevan": [
+        "S-1 PSIKOLOGI"
+      ],
+      "lokasi_formasi": "168 | SMA Unggul Garuda Timor Tengah Selatan, Provinsi Nusa Tenggara Timur | Subbagian Tata Usaha",
+      "is_disabilitas": "0",
+      "jumlah": 1,
+      "usia_min": 18,
+      "usia_max": 35,
+      "jobdesc": "Melaksanakan penelaahan, analisis, pengkajian teknis, serta penyusunan bahan rekomendasi kebijakan dan tata kelola penyelenggaraan pendidikan unggulan, program akademik, pembinaan asrama, dan kemitraan pada SMA Unggul Garuda Baru.",
+      "penghasilan_min": 9880850,
+      "penghasilan_max": 11670350,
+      "is_butuh_str": null,
+      "persyaratan": [
+        {
+          "nama": "Hasil pindai (scan) dokumen asli sertifikat kemampuan bahasa Inggris berupa IELTS (International English Language Testing System), TOEFL iBT (Internet-Based Test), PTE Academic (Pearson Test of English Academic), atau TOEFL ITP (Institutional Testing Program), baik hasil Official Test maupun Prediction Test, yang diterbitkan oleh lembaga pendidikan dan/atau lembaga pelatihan resmi/terdaftar.",
+          "wajib": 1
+        },
+        {
+          "nama": "<b>Bukti predikat lulusan terbaik (cum laude)</b>; dan <b>Bukti akreditasi</b> perguruan tinggi <b>dan</b> program studi masing-masing <b>A/Unggul</b> pada saat tanggal kelulusan dari PDDikti/BAN-PT/LAM. Seluruh dokumen digabung dalam 1 (satu) file pdf.",
+          "wajib": 1
+        },
+        {
+          "nama": "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+          "wajib": 1
+        },
+        {
+          "nama": "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+          "wajib": 1
+        }
+      ]
+    },
+    {
+      "id": "346244a3-4391-4ce4-b0d0-15bd78c6fd36",
+      "event_id": "01a1f6d0-b9de-7098-8ffc-ea929f5ad285",
+      "nama_event": "Seleksi CASN Nasional 2026",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "jenis_pengadaan": "CPNS",
+      "jenis_formasi": "PENYANDANG DISABILITAS",
+      "periode": 1,
+      "jabatan_kode": "JP4291044",
+      "nama_jabatan": "PENELAAH TEKNIS KEBIJAKAN",
+      "nama_pendidikan": "D-IV ILMU KOMUNIKASI | D-IV HUBUNGAN MASYARAKAT | D-IV PENYIARAN | D-IV PENGELOLAAN ARSIP DAN REKAMAN INFORMASI | D-IV MANAJEMEN REKOD DAN ARSIP | D-IV MANAJEMEN KEUANGAN SEKTOR PUBLIK | D-IV ILMU HUBUNGAN MASYARAKAT | D-IV KEUANGAN PUBLIK | D-IV MANAJEMEN SUMBER DAYA MANUSIA SEKTOR PUBLIK | D-IV AKUNTANSI | D-IV KEARSIPAN | D-IV JURNALISTIK | D-IV MANAJEMEN KOMUNIKASI | D-IV AKUNTANSI PERPAJAKAN | D-IV KOMUNIKASI | D-IV KEBIJAKAN DAN MANAJEMEN PAJAK | D-IV TEKNOLOGI REKAYASA KOMPUTER | D-IV KEARSIPAN DIGITAL | D-IV LAYANAN PUBLIK | D-IV MANAJEMEN KONTRAK PEMERINTAH | D-IV TEKNOLOGI REKAYASA JARINGAN | D-IV KEARSIPAN DAN INFORMASI DIGITAL | S-1 KEBIJAKAN PUBLIK | S-1 ILMU STATISTIK | S-1 ILMU MANAJEMEN | S-1 ILMU INFORMATIKA | S-1 KOMUNIKASI DAN PENGEMBANGAN MASYARAKAT | S-1 AKUNTANSI MANAJERIAL | S-1 ILMU KOMUNIKASI BIDANG ILMU HUMAS | S-1 ADMINISTRASI NEGARA | S-1 TEKNIK INFORMATIKA | S-1 AKUNTANSI | S-1 TEKNIK KOMPUTER | S-1 ILMU KOMPUTASI | S-1 KOMUNIKASI PUBLIK | S-1 MANAJEMEN | S-1 SAINS KOMPUTASI | D-IV AKUNTANSI SEKTOR PUBLIK | D-IV ANALIS KEUANGAN | S-1 HUBUNGAN MASSA | S-1 KEBIJAKAN PENDIDIKAN | S-1 ADMINISTRASI PAJAK | S-1 KOMUNIKASI DAN PENYIARAN | S-1 ILMU INFORMASI | D-IV TEKNOLOGI REKAYASA INTERNET | S-1 TEKNIK SIPIL | S-1 PENDIDIKAN KOMPUTER | S-1 DESAIN KOMUNIKASI VISUAL | S-1 DESAIN KOMUNIKASI | S-1 ADMINISTRASI | S-1 ILMU ADMINISTRASI PUBLIK | S-1 ILMU ADMINISTRASI NEGARA | S-1 ADMINISTRASI KOMUNIKASI | S-1 ADMINISTRASI PUBLISISTIK/JURNALISTIK | S-1 PSIKOLOGI | S-1 ILMU KOMPUTER | S-1 STATISTIKA TERAPAN | S-1 ILMU KOMUNIKASI | S-1 KOMUNIKASI JURNALISTIK | S-1 KOMUNIKASI HUMAS | S-1 KOMUNIKASI PUBLISISTIK | S-1 KOMUNIKASI MASSA | S-1 PUBLISISTIK KEHUMASAN | S-1 KEARSIPAN | S-1 TEKNOLOGI INFORMASI | S-1 ILMU KOMUNIKASI/HUBUNGAN MASYARAKAT | S-1 HUBUNGAN INTERNASIONAL | S-1 AGROTEKNOLOGI | S-1 INFORMATIKA | S-1 STUDI PEMBANGUNAN | S-1 PUBLIC RELATION | S-1 ILMU AKTUARIA | S-1 ILMU STATISTIKA | S-1 PENYIARAN | S-1 ILMU KOMUNIKASI BIDANG ILMU JURNALISTIK | S-1 SAINS DATA | S-1 SAINS INFORMASI | S-1 STUDI PEMERINTAHAN | S-1 SAINS AKTUARIA | S-1 ADMINISTRASI PUBLIK | S-1 ILMU KOMUNIKASI JURNALISTIK | S-1 ILMU PEMERINTAHAN | S-1 MANAJEMEN DAN KEBIJAKAN PUBLIK | D-IV KOMUNIKASI HUBUNGAN MASYARAKAT",
+      "pendidikan_relevan": [
+        "S-1 PSIKOLOGI"
+      ],
+      "lokasi_formasi": "168 | SMA Unggul Garuda Timor Tengah Selatan, Provinsi Nusa Tenggara Timur | Subbagian Tata Usaha",
+      "is_disabilitas": "1",
+      "jumlah": 1,
+      "usia_min": 18,
+      "usia_max": 35,
+      "jobdesc": "Melaksanakan penelaahan, analisis, pengkajian teknis, serta penyusunan bahan rekomendasi kebijakan dan tata kelola penyelenggaraan pendidikan unggulan, program akademik, pembinaan asrama, dan kemitraan pada SMA Unggul Garuda Baru.",
+      "penghasilan_min": 9880850,
+      "penghasilan_max": 11670350,
+      "is_butuh_str": null,
+      "persyaratan": [
+        {
+          "nama": "Hasil pindai (scan) dokumen asli sertifikat kemampuan bahasa Inggris berupa IELTS (International English Language Testing System), TOEFL iBT (Internet-Based Test), PTE Academic (Pearson Test of English Academic), atau TOEFL ITP (Institutional Testing Program), baik hasil Official Test maupun Prediction Test, yang diterbitkan oleh lembaga pendidikan dan/atau lembaga pelatihan resmi/terdaftar.",
+          "wajib": 1
+        },
+        {
+          "nama": "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+          "wajib": 1
+        },
+        {
+          "nama": "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+          "wajib": 1
+        }
+      ]
+    },
+    {
+      "id": "3c9f0cf7-d540-40f2-b3c2-0beb190f34eb",
+      "event_id": "01a1f6d0-b9de-7098-8ffc-ea929f5ad285",
+      "nama_event": "Seleksi CASN Nasional 2026",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "jenis_pengadaan": "CPNS",
+      "jenis_formasi": "UMUM",
+      "periode": 1,
+      "jabatan_kode": "JF0008014",
+      "nama_jabatan": "Analis Sumber Daya Manusia Aparatur Ahli Pertama",
+      "nama_pendidikan": "S-1 KEBIJAKAN PEMERINTAHAN | S-1 SISTEM DAN TEKNOLOGI INFORMASI | S-1 TEKNIK INFORMATIKA | S-1 MANAJEMEN | S-1 PSIKOLOGI | S-1 TEKNOLOGI INFORMASI | S-1 INFORMATIKA | S-1 STUDI PEMERINTAHAN | S-1 STUDI KEBIJAKAN PUBLIK",
+      "pendidikan_relevan": [
+        "S-1 PSIKOLOGI"
+      ],
+      "lokasi_formasi": "2075 | Universitas Pembangunan Nasional \"Veteran\" Jakarta | Biro Perencanaan, Keuangan, dan Umum | Bagian Umum",
+      "is_disabilitas": "0",
+      "jumlah": 1,
+      "usia_min": 18,
+      "usia_max": 35,
+      "jobdesc": "Melakukan pengelolaan sistem Sumber Daya Manusia (SDM) Aparatur melalui kegiatan perumusan, analisis, evaluasi, pengembangan, asistensi, konsultasi dan penyusunan saran kebijakan dalam konteks kebutuhan serta kepentingan terbaik organisasi sesuai dengan peraturan perundang-undangan dan praktik SDM professional mutakhir",
+      "penghasilan_min": 2785700,
+      "penghasilan_max": 7380850,
+      "is_butuh_str": null,
+      "persyaratan": [
+        {
+          "nama": "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+          "wajib": 1
+        },
+        {
+          "nama": "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+          "wajib": 1
+        }
+      ]
+    },
+    {
+      "id": "3dc10163-7c74-45ea-8fc1-ee3fb3a22c8c",
+      "event_id": "01a1f6d0-b9de-7098-8ffc-ea929f5ad285",
+      "nama_event": "Seleksi CASN Nasional 2026",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "jenis_pengadaan": "CPNS",
+      "jenis_formasi": "LULUSAN TERBAIK",
+      "periode": 1,
+      "jabatan_kode": "JP4291044",
+      "nama_jabatan": "PENELAAH TEKNIS KEBIJAKAN",
+      "nama_pendidikan": "D-IV ILMU KOMUNIKASI | D-IV HUBUNGAN MASYARAKAT | D-IV PENYIARAN | D-IV PENGELOLAAN ARSIP DAN REKAMAN INFORMASI | D-IV MANAJEMEN REKOD DAN ARSIP | D-IV MANAJEMEN KEUANGAN SEKTOR PUBLIK | D-IV ILMU HUBUNGAN MASYARAKAT | D-IV KEUANGAN PUBLIK | D-IV MANAJEMEN SUMBER DAYA MANUSIA SEKTOR PUBLIK | D-IV AKUNTANSI | D-IV KEARSIPAN | D-IV JURNALISTIK | D-IV MANAJEMEN KOMUNIKASI | D-IV AKUNTANSI PERPAJAKAN | D-IV KOMUNIKASI | D-IV KEBIJAKAN DAN MANAJEMEN PAJAK | D-IV TEKNOLOGI REKAYASA KOMPUTER | D-IV KEARSIPAN DIGITAL | D-IV LAYANAN PUBLIK | D-IV MANAJEMEN KONTRAK PEMERINTAH | D-IV TEKNOLOGI REKAYASA JARINGAN | D-IV KEARSIPAN DAN INFORMASI DIGITAL | S-1 KEBIJAKAN PUBLIK | S-1 ILMU STATISTIK | S-1 ILMU MANAJEMEN | S-1 ILMU INFORMATIKA | S-1 KOMUNIKASI DAN PENGEMBANGAN MASYARAKAT | S-1 AKUNTANSI MANAJERIAL | S-1 ILMU KOMUNIKASI BIDANG ILMU HUMAS | S-1 ADMINISTRASI NEGARA | S-1 TEKNIK INFORMATIKA | S-1 AKUNTANSI | S-1 TEKNIK KOMPUTER | S-1 ILMU KOMPUTASI | S-1 KOMUNIKASI PUBLIK | S-1 MANAJEMEN | S-1 SAINS KOMPUTASI | D-IV AKUNTANSI SEKTOR PUBLIK | D-IV ANALIS KEUANGAN | S-1 HUBUNGAN MASSA | S-1 KEBIJAKAN PENDIDIKAN | S-1 ADMINISTRASI PAJAK | S-1 KOMUNIKASI DAN PENYIARAN | S-1 ILMU INFORMASI | D-IV TEKNOLOGI REKAYASA INTERNET | S-1 TEKNIK SIPIL | S-1 PENDIDIKAN KOMPUTER | S-1 DESAIN KOMUNIKASI VISUAL | S-1 DESAIN KOMUNIKASI | S-1 ADMINISTRASI | S-1 ILMU ADMINISTRASI PUBLIK | S-1 ILMU ADMINISTRASI NEGARA | S-1 ADMINISTRASI KOMUNIKASI | S-1 ADMINISTRASI PUBLISISTIK/JURNALISTIK | S-1 PSIKOLOGI | S-1 ILMU KOMPUTER | S-1 STATISTIKA TERAPAN | S-1 ILMU KOMUNIKASI | S-1 KOMUNIKASI JURNALISTIK | S-1 KOMUNIKASI HUMAS | S-1 KOMUNIKASI PUBLISISTIK | S-1 KOMUNIKASI MASSA | S-1 PUBLISISTIK KEHUMASAN | S-1 KEARSIPAN | S-1 TEKNOLOGI INFORMASI | S-1 ILMU KOMUNIKASI/HUBUNGAN MASYARAKAT | S-1 HUBUNGAN INTERNASIONAL | S-1 AGROTEKNOLOGI | S-1 INFORMATIKA | S-1 STUDI PEMBANGUNAN | S-1 PUBLIC RELATION | S-1 ILMU AKTUARIA | S-1 ILMU STATISTIKA | S-1 PENYIARAN | S-1 ILMU KOMUNIKASI BIDANG ILMU JURNALISTIK | S-1 SAINS DATA | S-1 SAINS INFORMASI | S-1 STUDI PEMERINTAHAN | S-1 SAINS AKTUARIA | S-1 ADMINISTRASI PUBLIK | S-1 ILMU KOMUNIKASI JURNALISTIK | S-1 ILMU PEMERINTAHAN | S-1 MANAJEMEN DAN KEBIJAKAN PUBLIK | D-IV KOMUNIKASI HUBUNGAN MASYARAKAT",
+      "pendidikan_relevan": [
+        "S-1 PSIKOLOGI"
+      ],
+      "lokasi_formasi": "172 | SMA Unggul Garuda Rejang Lebong, Provinsi Bengkulu | Subbagian Tata Usaha",
+      "is_disabilitas": "0",
+      "jumlah": 1,
+      "usia_min": 18,
+      "usia_max": 35,
+      "jobdesc": "Melaksanakan penelaahan, analisis, pengkajian teknis, serta penyusunan bahan rekomendasi kebijakan dan tata kelola penyelenggaraan pendidikan unggulan, program akademik, pembinaan asrama, dan kemitraan pada SMA Unggul Garuda Baru.",
+      "penghasilan_min": 9880850,
+      "penghasilan_max": 11670350,
+      "is_butuh_str": null,
+      "persyaratan": [
+        {
+          "nama": "Hasil pindai (scan) dokumen asli sertifikat kemampuan bahasa Inggris berupa IELTS (International English Language Testing System), TOEFL iBT (Internet-Based Test), PTE Academic (Pearson Test of English Academic), atau TOEFL ITP (Institutional Testing Program), baik hasil Official Test maupun Prediction Test, yang diterbitkan oleh lembaga pendidikan dan/atau lembaga pelatihan resmi/terdaftar.",
+          "wajib": 1
+        },
+        {
+          "nama": "<b>Bukti predikat lulusan terbaik (cum laude)</b>; dan <b>Bukti akreditasi</b> perguruan tinggi <b>dan</b> program studi masing-masing <b>A/Unggul</b> pada saat tanggal kelulusan dari PDDikti/BAN-PT/LAM. Seluruh dokumen digabung dalam 1 (satu) file pdf.",
+          "wajib": 1
+        },
+        {
+          "nama": "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+          "wajib": 1
+        },
+        {
+          "nama": "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+          "wajib": 1
+        }
+      ]
+    },
+    {
+      "id": "4cfe2455-2c54-4da6-8361-3ed08190baf2",
+      "event_id": "01a1f6d0-b9de-7098-8ffc-ea929f5ad285",
+      "nama_event": "Seleksi CASN Nasional 2026",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "jenis_pengadaan": "CPNS",
+      "jenis_formasi": "PENYANDANG DISABILITAS",
+      "periode": 1,
+      "jabatan_kode": "JP4291044",
+      "nama_jabatan": "PENELAAH TEKNIS KEBIJAKAN",
+      "nama_pendidikan": "D-IV ILMU KOMUNIKASI | D-IV HUBUNGAN MASYARAKAT | D-IV PENYIARAN | D-IV PENGELOLAAN ARSIP DAN REKAMAN INFORMASI | D-IV MANAJEMEN REKOD DAN ARSIP | D-IV MANAJEMEN KEUANGAN SEKTOR PUBLIK | D-IV ILMU HUBUNGAN MASYARAKAT | D-IV KEUANGAN PUBLIK | D-IV MANAJEMEN SUMBER DAYA MANUSIA SEKTOR PUBLIK | D-IV AKUNTANSI | D-IV KEARSIPAN | D-IV JURNALISTIK | D-IV MANAJEMEN KOMUNIKASI | D-IV AKUNTANSI PERPAJAKAN | D-IV KOMUNIKASI | D-IV KEBIJAKAN DAN MANAJEMEN PAJAK | D-IV TEKNOLOGI REKAYASA KOMPUTER | D-IV KEARSIPAN DIGITAL | D-IV LAYANAN PUBLIK | D-IV MANAJEMEN KONTRAK PEMERINTAH | D-IV TEKNOLOGI REKAYASA JARINGAN | D-IV KEARSIPAN DAN INFORMASI DIGITAL | S-1 KEBIJAKAN PUBLIK | S-1 ILMU STATISTIK | S-1 ILMU MANAJEMEN | S-1 ILMU INFORMATIKA | S-1 KOMUNIKASI DAN PENGEMBANGAN MASYARAKAT | S-1 AKUNTANSI MANAJERIAL | S-1 ILMU KOMUNIKASI BIDANG ILMU HUMAS | S-1 ADMINISTRASI NEGARA | S-1 TEKNIK INFORMATIKA | S-1 AKUNTANSI | S-1 TEKNIK KOMPUTER | S-1 ILMU KOMPUTASI | S-1 KOMUNIKASI PUBLIK | S-1 MANAJEMEN | S-1 SAINS KOMPUTASI | D-IV AKUNTANSI SEKTOR PUBLIK | D-IV ANALIS KEUANGAN | S-1 HUBUNGAN MASSA | S-1 KEBIJAKAN PENDIDIKAN | S-1 ADMINISTRASI PAJAK | S-1 KOMUNIKASI DAN PENYIARAN | S-1 ILMU INFORMASI | D-IV TEKNOLOGI REKAYASA INTERNET | S-1 TEKNIK SIPIL | S-1 PENDIDIKAN KOMPUTER | S-1 DESAIN KOMUNIKASI VISUAL | S-1 DESAIN KOMUNIKASI | S-1 ADMINISTRASI | S-1 ILMU ADMINISTRASI PUBLIK | S-1 ILMU ADMINISTRASI NEGARA | S-1 ADMINISTRASI KOMUNIKASI | S-1 ADMINISTRASI PUBLISISTIK/JURNALISTIK | S-1 PSIKOLOGI | S-1 ILMU KOMPUTER | S-1 STATISTIKA TERAPAN | S-1 ILMU KOMUNIKASI | S-1 KOMUNIKASI JURNALISTIK | S-1 KOMUNIKASI HUMAS | S-1 KOMUNIKASI PUBLISISTIK | S-1 KOMUNIKASI MASSA | S-1 PUBLISISTIK KEHUMASAN | S-1 KEARSIPAN | S-1 TEKNOLOGI INFORMASI | S-1 ILMU KOMUNIKASI/HUBUNGAN MASYARAKAT | S-1 HUBUNGAN INTERNASIONAL | S-1 AGROTEKNOLOGI | S-1 INFORMATIKA | S-1 STUDI PEMBANGUNAN | S-1 PUBLIC RELATION | S-1 ILMU AKTUARIA | S-1 ILMU STATISTIKA | S-1 PENYIARAN | S-1 ILMU KOMUNIKASI BIDANG ILMU JURNALISTIK | S-1 SAINS DATA | S-1 SAINS INFORMASI | S-1 STUDI PEMERINTAHAN | S-1 SAINS AKTUARIA | S-1 ADMINISTRASI PUBLIK | S-1 ILMU KOMUNIKASI JURNALISTIK | S-1 ILMU PEMERINTAHAN | S-1 MANAJEMEN DAN KEBIJAKAN PUBLIK | D-IV KOMUNIKASI HUBUNGAN MASYARAKAT",
+      "pendidikan_relevan": [
+        "S-1 PSIKOLOGI"
+      ],
+      "lokasi_formasi": "169 | SMA Unggul Garuda Konawe Selatan, Provinsi Sulawesi Tenggara | Subbagian Tata Usaha",
+      "is_disabilitas": "1",
+      "jumlah": 1,
+      "usia_min": 18,
+      "usia_max": 35,
+      "jobdesc": "Melaksanakan penelaahan, analisis, pengkajian teknis, serta penyusunan bahan rekomendasi kebijakan dan tata kelola penyelenggaraan pendidikan unggulan, program akademik, pembinaan asrama, dan kemitraan pada SMA Unggul Garuda Baru.",
+      "penghasilan_min": 9880850,
+      "penghasilan_max": 11670350,
+      "is_butuh_str": null,
+      "persyaratan": [
+        {
+          "nama": "Hasil pindai (scan) dokumen asli sertifikat kemampuan bahasa Inggris berupa IELTS (International English Language Testing System), TOEFL iBT (Internet-Based Test), PTE Academic (Pearson Test of English Academic), atau TOEFL ITP (Institutional Testing Program), baik hasil Official Test maupun Prediction Test, yang diterbitkan oleh lembaga pendidikan dan/atau lembaga pelatihan resmi/terdaftar.",
+          "wajib": 1
+        },
+        {
+          "nama": "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+          "wajib": 1
+        },
+        {
+          "nama": "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+          "wajib": 1
+        }
+      ]
+    },
+    {
+      "id": "56801e9c-4af7-47b9-94d4-29eb41c11c1e",
+      "event_id": "01a1f6d0-b9de-7098-8ffc-ea929f5ad285",
+      "nama_event": "Seleksi CASN Nasional 2026",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "jenis_pengadaan": "CPNS",
+      "jenis_formasi": "UMUM",
+      "periode": 1,
+      "jabatan_kode": "JF0008014",
+      "nama_jabatan": "Analis Sumber Daya Manusia Aparatur Ahli Pertama",
+      "nama_pendidikan": "S-1 KEBIJAKAN PUBLIK | S-1 ADMINISTRASI NEGARA | S-1 MANAJEMEN SDM | S-1 PEMERINTAHAN | S-1 MANAJEMEN | S-1 PSIKOLOGI | S-1 INFORMATIKA | S-1 MANAJEMEN PUBLIK | S-1 PENGEMBANGAN SUMBER DAYA MANUSIA | S-1 ILMU PEMERINTAHAN",
+      "pendidikan_relevan": [
+        "S-1 PSIKOLOGI"
+      ],
+      "lokasi_formasi": "6556 | Direktorat Jenderal Sains dan Teknologi | Sekretariat Direktorat Jenderal Sains dan Teknologi | Bagian Keuangan dan Umum",
+      "is_disabilitas": "0",
+      "jumlah": 1,
+      "usia_min": 18,
+      "usia_max": 35,
+      "jobdesc": "Melakukan pengelolaan sistem Sumber Daya Manusia (SDM) Aparatur melalui kegiatan perumusan, analisis, evaluasi, pengembangan, asistensi, konsultasi dan penyusunan saran kebijakan dalam konteks kebutuhan serta kepentingan terbaik organisasi sesuai dengan peraturan perundang-undangan dan praktik SDM professional mutakhir",
+      "penghasilan_min": 2785700,
+      "penghasilan_max": 7380850,
+      "is_butuh_str": null,
+      "persyaratan": [
+        {
+          "nama": "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+          "wajib": 1
+        },
+        {
+          "nama": "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+          "wajib": 1
+        }
+      ]
+    },
+    {
+      "id": "672c6248-6921-4705-81ad-20dbf85d3178",
+      "event_id": "01a1f6d0-b9de-7098-8ffc-ea929f5ad285",
+      "nama_event": "Seleksi CASN Nasional 2026",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "jenis_pengadaan": "CPNS",
+      "jenis_formasi": "UMUM",
+      "periode": 1,
+      "jabatan_kode": "JP4291044",
+      "nama_jabatan": "PENELAAH TEKNIS KEBIJAKAN",
+      "nama_pendidikan": "D-IV ILMU KOMUNIKASI | D-IV HUBUNGAN MASYARAKAT | D-IV PENYIARAN | D-IV PENGELOLAAN ARSIP DAN REKAMAN INFORMASI | D-IV MANAJEMEN REKOD DAN ARSIP | D-IV MANAJEMEN KEUANGAN SEKTOR PUBLIK | D-IV ILMU HUBUNGAN MASYARAKAT | D-IV KEUANGAN PUBLIK | D-IV MANAJEMEN SUMBER DAYA MANUSIA SEKTOR PUBLIK | D-IV AKUNTANSI | D-IV KEARSIPAN | D-IV JURNALISTIK | D-IV MANAJEMEN KOMUNIKASI | D-IV AKUNTANSI PERPAJAKAN | D-IV KOMUNIKASI | D-IV KEBIJAKAN DAN MANAJEMEN PAJAK | D-IV TEKNOLOGI REKAYASA KOMPUTER | D-IV KEARSIPAN DIGITAL | D-IV LAYANAN PUBLIK | D-IV MANAJEMEN KONTRAK PEMERINTAH | D-IV TEKNOLOGI REKAYASA JARINGAN | D-IV KEARSIPAN DAN INFORMASI DIGITAL | S-1 KEBIJAKAN PUBLIK | S-1 ILMU STATISTIK | S-1 ILMU MANAJEMEN | S-1 ILMU INFORMATIKA | S-1 KOMUNIKASI DAN PENGEMBANGAN MASYARAKAT | S-1 AKUNTANSI MANAJERIAL | S-1 ILMU KOMUNIKASI BIDANG ILMU HUMAS | S-1 ADMINISTRASI NEGARA | S-1 TEKNIK INFORMATIKA | S-1 AKUNTANSI | S-1 TEKNIK KOMPUTER | S-1 ILMU KOMPUTASI | S-1 KOMUNIKASI PUBLIK | S-1 MANAJEMEN | S-1 SAINS KOMPUTASI | D-IV AKUNTANSI SEKTOR PUBLIK | D-IV ANALIS KEUANGAN | S-1 HUBUNGAN MASSA | S-1 KEBIJAKAN PENDIDIKAN | S-1 ADMINISTRASI PAJAK | S-1 KOMUNIKASI DAN PENYIARAN | S-1 ILMU INFORMASI | D-IV TEKNOLOGI REKAYASA INTERNET | S-1 TEKNIK SIPIL | S-1 PENDIDIKAN KOMPUTER | S-1 DESAIN KOMUNIKASI VISUAL | S-1 DESAIN KOMUNIKASI | S-1 ADMINISTRASI | S-1 ILMU ADMINISTRASI PUBLIK | S-1 ILMU ADMINISTRASI NEGARA | S-1 ADMINISTRASI KOMUNIKASI | S-1 ADMINISTRASI PUBLISISTIK/JURNALISTIK | S-1 PSIKOLOGI | S-1 ILMU KOMPUTER | S-1 STATISTIKA TERAPAN | S-1 ILMU KOMUNIKASI | S-1 KOMUNIKASI JURNALISTIK | S-1 KOMUNIKASI HUMAS | S-1 KOMUNIKASI PUBLISISTIK | S-1 KOMUNIKASI MASSA | S-1 PUBLISISTIK KEHUMASAN | S-1 KEARSIPAN | S-1 TEKNOLOGI INFORMASI | S-1 ILMU KOMUNIKASI/HUBUNGAN MASYARAKAT | S-1 HUBUNGAN INTERNASIONAL | S-1 AGROTEKNOLOGI | S-1 INFORMATIKA | S-1 STUDI PEMBANGUNAN | S-1 PUBLIC RELATION | S-1 ILMU AKTUARIA | S-1 ILMU STATISTIKA | S-1 PENYIARAN | S-1 ILMU KOMUNIKASI BIDANG ILMU JURNALISTIK | S-1 SAINS DATA | S-1 SAINS INFORMASI | S-1 STUDI PEMERINTAHAN | S-1 SAINS AKTUARIA | S-1 ADMINISTRASI PUBLIK | S-1 ILMU KOMUNIKASI JURNALISTIK | S-1 ILMU PEMERINTAHAN | S-1 MANAJEMEN DAN KEBIJAKAN PUBLIK | D-IV KOMUNIKASI HUBUNGAN MASYARAKAT",
+      "pendidikan_relevan": [
+        "S-1 PSIKOLOGI"
+      ],
+      "lokasi_formasi": "169 | SMA Unggul Garuda Konawe Selatan, Provinsi Sulawesi Tenggara | Subbagian Tata Usaha",
+      "is_disabilitas": "0",
+      "jumlah": 9,
+      "usia_min": 18,
+      "usia_max": 35,
+      "jobdesc": "Melaksanakan penelaahan, analisis, pengkajian teknis, serta penyusunan bahan rekomendasi kebijakan dan tata kelola penyelenggaraan pendidikan unggulan, program akademik, pembinaan asrama, dan kemitraan pada SMA Unggul Garuda Baru.",
+      "penghasilan_min": 9880850,
+      "penghasilan_max": 11670350,
+      "is_butuh_str": null,
+      "persyaratan": [
+        {
+          "nama": "Hasil pindai (scan) dokumen asli sertifikat kemampuan bahasa Inggris berupa IELTS (International English Language Testing System), TOEFL iBT (Internet-Based Test), PTE Academic (Pearson Test of English Academic), atau TOEFL ITP (Institutional Testing Program), baik hasil Official Test maupun Prediction Test, yang diterbitkan oleh lembaga pendidikan dan/atau lembaga pelatihan resmi/terdaftar.",
+          "wajib": 1
+        },
+        {
+          "nama": "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+          "wajib": 1
+        },
+        {
+          "nama": "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+          "wajib": 1
+        }
+      ]
+    },
+    {
+      "id": "685eaa34-f518-4505-a3f1-8580c973b095",
+      "event_id": "01a1f6d0-b9de-7098-8ffc-ea929f5ad285",
+      "nama_event": "Seleksi CASN Nasional 2026",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "jenis_pengadaan": "CPNS",
+      "jenis_formasi": "UMUM",
+      "periode": 1,
+      "jabatan_kode": "JP4291044",
+      "nama_jabatan": "PENELAAH TEKNIS KEBIJAKAN",
+      "nama_pendidikan": "D-IV ILMU KOMUNIKASI | D-IV HUBUNGAN MASYARAKAT | D-IV PENYIARAN | D-IV PENGELOLAAN ARSIP DAN REKAMAN INFORMASI | D-IV MANAJEMEN REKOD DAN ARSIP | D-IV MANAJEMEN KEUANGAN SEKTOR PUBLIK | D-IV ILMU HUBUNGAN MASYARAKAT | D-IV KEUANGAN PUBLIK | D-IV MANAJEMEN SUMBER DAYA MANUSIA SEKTOR PUBLIK | D-IV AKUNTANSI | D-IV KEARSIPAN | D-IV JURNALISTIK | D-IV MANAJEMEN KOMUNIKASI | D-IV AKUNTANSI PERPAJAKAN | D-IV KOMUNIKASI | D-IV KEBIJAKAN DAN MANAJEMEN PAJAK | D-IV TEKNOLOGI REKAYASA KOMPUTER | D-IV KEARSIPAN DIGITAL | D-IV LAYANAN PUBLIK | D-IV MANAJEMEN KONTRAK PEMERINTAH | D-IV TEKNOLOGI REKAYASA JARINGAN | D-IV KEARSIPAN DAN INFORMASI DIGITAL | S-1 KEBIJAKAN PUBLIK | S-1 ILMU STATISTIK | S-1 ILMU MANAJEMEN | S-1 ILMU INFORMATIKA | S-1 KOMUNIKASI DAN PENGEMBANGAN MASYARAKAT | S-1 AKUNTANSI MANAJERIAL | S-1 ILMU KOMUNIKASI BIDANG ILMU HUMAS | S-1 ADMINISTRASI NEGARA | S-1 TEKNIK INFORMATIKA | S-1 AKUNTANSI | S-1 TEKNIK KOMPUTER | S-1 ILMU KOMPUTASI | S-1 KOMUNIKASI PUBLIK | S-1 MANAJEMEN | S-1 SAINS KOMPUTASI | D-IV AKUNTANSI SEKTOR PUBLIK | D-IV ANALIS KEUANGAN | S-1 HUBUNGAN MASSA | S-1 KEBIJAKAN PENDIDIKAN | S-1 ADMINISTRASI PAJAK | S-1 KOMUNIKASI DAN PENYIARAN | S-1 ILMU INFORMASI | D-IV TEKNOLOGI REKAYASA INTERNET | S-1 TEKNIK SIPIL | S-1 PENDIDIKAN KOMPUTER | S-1 DESAIN KOMUNIKASI VISUAL | S-1 DESAIN KOMUNIKASI | S-1 ADMINISTRASI | S-1 ILMU ADMINISTRASI PUBLIK | S-1 ILMU ADMINISTRASI NEGARA | S-1 ADMINISTRASI KOMUNIKASI | S-1 ADMINISTRASI PUBLISISTIK/JURNALISTIK | S-1 PSIKOLOGI | S-1 ILMU KOMPUTER | S-1 STATISTIKA TERAPAN | S-1 ILMU KOMUNIKASI | S-1 KOMUNIKASI JURNALISTIK | S-1 KOMUNIKASI HUMAS | S-1 KOMUNIKASI PUBLISISTIK | S-1 KOMUNIKASI MASSA | S-1 PUBLISISTIK KEHUMASAN | S-1 KEARSIPAN | S-1 TEKNOLOGI INFORMASI | S-1 ILMU KOMUNIKASI/HUBUNGAN MASYARAKAT | S-1 HUBUNGAN INTERNASIONAL | S-1 AGROTEKNOLOGI | S-1 INFORMATIKA | S-1 STUDI PEMBANGUNAN | S-1 PUBLIC RELATION | S-1 ILMU AKTUARIA | S-1 ILMU STATISTIKA | S-1 PENYIARAN | S-1 ILMU KOMUNIKASI BIDANG ILMU JURNALISTIK | S-1 SAINS DATA | S-1 SAINS INFORMASI | S-1 STUDI PEMERINTAHAN | S-1 SAINS AKTUARIA | S-1 ADMINISTRASI PUBLIK | S-1 ILMU KOMUNIKASI JURNALISTIK | S-1 ILMU PEMERINTAHAN | S-1 MANAJEMEN DAN KEBIJAKAN PUBLIK | D-IV KOMUNIKASI HUBUNGAN MASYARAKAT",
+      "pendidikan_relevan": [
+        "S-1 PSIKOLOGI"
+      ],
+      "lokasi_formasi": "170 | SMA Unggul Garuda Bulungan, Provinsi Kalimantan Utara | Subbagian Tata Usaha",
+      "is_disabilitas": "0",
+      "jumlah": 8,
+      "usia_min": 18,
+      "usia_max": 35,
+      "jobdesc": "Melaksanakan penelaahan, analisis, pengkajian teknis, serta penyusunan bahan rekomendasi kebijakan dan tata kelola penyelenggaraan pendidikan unggulan, program akademik, pembinaan asrama, dan kemitraan pada SMA Unggul Garuda Baru.",
+      "penghasilan_min": 9880850,
+      "penghasilan_max": 11670350,
+      "is_butuh_str": null,
+      "persyaratan": [
+        {
+          "nama": "Hasil pindai (scan) dokumen asli sertifikat kemampuan bahasa Inggris berupa IELTS (International English Language Testing System), TOEFL iBT (Internet-Based Test), PTE Academic (Pearson Test of English Academic), atau TOEFL ITP (Institutional Testing Program), baik hasil Official Test maupun Prediction Test, yang diterbitkan oleh lembaga pendidikan dan/atau lembaga pelatihan resmi/terdaftar.",
+          "wajib": 1
+        },
+        {
+          "nama": "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+          "wajib": 1
+        },
+        {
+          "nama": "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+          "wajib": 1
+        }
+      ]
+    },
+    {
+      "id": "6a9e18ea-26a7-48af-beb6-466d09e60703",
+      "event_id": "01a1f6d0-b9de-7098-8ffc-ea929f5ad285",
+      "nama_event": "Seleksi CASN Nasional 2026",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "jenis_pengadaan": "CPNS",
+      "jenis_formasi": "LULUSAN TERBAIK",
+      "periode": 1,
+      "jabatan_kode": "JP4291044",
+      "nama_jabatan": "PENELAAH TEKNIS KEBIJAKAN",
+      "nama_pendidikan": "D-IV ILMU KOMUNIKASI | D-IV HUBUNGAN MASYARAKAT | D-IV PENYIARAN | D-IV PENGELOLAAN ARSIP DAN REKAMAN INFORMASI | D-IV MANAJEMEN REKOD DAN ARSIP | D-IV MANAJEMEN KEUANGAN SEKTOR PUBLIK | D-IV ILMU HUBUNGAN MASYARAKAT | D-IV KEUANGAN PUBLIK | D-IV MANAJEMEN SUMBER DAYA MANUSIA SEKTOR PUBLIK | D-IV AKUNTANSI | D-IV KEARSIPAN | D-IV JURNALISTIK | D-IV MANAJEMEN KOMUNIKASI | D-IV AKUNTANSI PERPAJAKAN | D-IV KOMUNIKASI | D-IV KEBIJAKAN DAN MANAJEMEN PAJAK | D-IV TEKNOLOGI REKAYASA KOMPUTER | D-IV KEARSIPAN DIGITAL | D-IV LAYANAN PUBLIK | D-IV MANAJEMEN KONTRAK PEMERINTAH | D-IV TEKNOLOGI REKAYASA JARINGAN | D-IV KEARSIPAN DAN INFORMASI DIGITAL | S-1 KEBIJAKAN PUBLIK | S-1 ILMU STATISTIK | S-1 ILMU MANAJEMEN | S-1 ILMU INFORMATIKA | S-1 KOMUNIKASI DAN PENGEMBANGAN MASYARAKAT | S-1 AKUNTANSI MANAJERIAL | S-1 ILMU KOMUNIKASI BIDANG ILMU HUMAS | S-1 ADMINISTRASI NEGARA | S-1 TEKNIK INFORMATIKA | S-1 AKUNTANSI | S-1 TEKNIK KOMPUTER | S-1 ILMU KOMPUTASI | S-1 KOMUNIKASI PUBLIK | S-1 MANAJEMEN | S-1 SAINS KOMPUTASI | D-IV AKUNTANSI SEKTOR PUBLIK | D-IV ANALIS KEUANGAN | S-1 HUBUNGAN MASSA | S-1 KEBIJAKAN PENDIDIKAN | S-1 ADMINISTRASI PAJAK | S-1 KOMUNIKASI DAN PENYIARAN | S-1 ILMU INFORMASI | D-IV TEKNOLOGI REKAYASA INTERNET | S-1 TEKNIK SIPIL | S-1 PENDIDIKAN KOMPUTER | S-1 DESAIN KOMUNIKASI VISUAL | S-1 DESAIN KOMUNIKASI | S-1 ADMINISTRASI | S-1 ILMU ADMINISTRASI PUBLIK | S-1 ILMU ADMINISTRASI NEGARA | S-1 ADMINISTRASI KOMUNIKASI | S-1 ADMINISTRASI PUBLISISTIK/JURNALISTIK | S-1 PSIKOLOGI | S-1 ILMU KOMPUTER | S-1 STATISTIKA TERAPAN | S-1 ILMU KOMUNIKASI | S-1 KOMUNIKASI JURNALISTIK | S-1 KOMUNIKASI HUMAS | S-1 KOMUNIKASI PUBLISISTIK | S-1 KOMUNIKASI MASSA | S-1 PUBLISISTIK KEHUMASAN | S-1 KEARSIPAN | S-1 TEKNOLOGI INFORMASI | S-1 ILMU KOMUNIKASI/HUBUNGAN MASYARAKAT | S-1 HUBUNGAN INTERNASIONAL | S-1 AGROTEKNOLOGI | S-1 INFORMATIKA | S-1 STUDI PEMBANGUNAN | S-1 PUBLIC RELATION | S-1 ILMU AKTUARIA | S-1 ILMU STATISTIKA | S-1 PENYIARAN | S-1 ILMU KOMUNIKASI BIDANG ILMU JURNALISTIK | S-1 SAINS DATA | S-1 SAINS INFORMASI | S-1 STUDI PEMERINTAHAN | S-1 SAINS AKTUARIA | S-1 ADMINISTRASI PUBLIK | S-1 ILMU KOMUNIKASI JURNALISTIK | S-1 ILMU PEMERINTAHAN | S-1 MANAJEMEN DAN KEBIJAKAN PUBLIK | D-IV KOMUNIKASI HUBUNGAN MASYARAKAT",
+      "pendidikan_relevan": [
+        "S-1 PSIKOLOGI"
+      ],
+      "lokasi_formasi": "171 | SMA Unggul Garuda Manokwari, Provinsi Papua Barat | Subbagian Tata Usaha",
+      "is_disabilitas": "0",
+      "jumlah": 1,
+      "usia_min": 18,
+      "usia_max": 35,
+      "jobdesc": "Melaksanakan penelaahan, analisis, pengkajian teknis, serta penyusunan bahan rekomendasi kebijakan dan tata kelola penyelenggaraan pendidikan unggulan, program akademik, pembinaan asrama, dan kemitraan pada SMA Unggul Garuda Baru.",
+      "penghasilan_min": 9880850,
+      "penghasilan_max": 11670350,
+      "is_butuh_str": null,
+      "persyaratan": [
+        {
+          "nama": "Hasil pindai (scan) dokumen asli sertifikat kemampuan bahasa Inggris berupa IELTS (International English Language Testing System), TOEFL iBT (Internet-Based Test), PTE Academic (Pearson Test of English Academic), atau TOEFL ITP (Institutional Testing Program), baik hasil Official Test maupun Prediction Test, yang diterbitkan oleh lembaga pendidikan dan/atau lembaga pelatihan resmi/terdaftar.",
+          "wajib": 1
+        },
+        {
+          "nama": "<b>Bukti predikat lulusan terbaik (cum laude)</b>; dan <b>Bukti akreditasi</b> perguruan tinggi <b>dan</b> program studi masing-masing <b>A/Unggul</b> pada saat tanggal kelulusan dari PDDikti/BAN-PT/LAM. Seluruh dokumen digabung dalam 1 (satu) file pdf.",
+          "wajib": 1
+        },
+        {
+          "nama": "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+          "wajib": 1
+        },
+        {
+          "nama": "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+          "wajib": 1
+        }
+      ]
+    },
+    {
+      "id": "6d67d015-ae17-4afd-9b61-34be33b1f930",
+      "event_id": "01a1f6d0-b9de-7098-8ffc-ea929f5ad285",
+      "nama_event": "Seleksi CASN Nasional 2026",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "jenis_pengadaan": "CPNS",
+      "jenis_formasi": "UMUM",
+      "periode": 1,
+      "jabatan_kode": "JF0008014",
+      "nama_jabatan": "Analis Sumber Daya Manusia Aparatur Ahli Pertama",
+      "nama_pendidikan": "S-1 ILMU PSIKOLOGI | S-1 ADMINISTRASI NEGARA | S-1 MANAJEMEN SDM | S-1 MANAJEMEN | S-1 PSIKOLOGI | S-1 ADMINISTRASI PUBLIK",
+      "pendidikan_relevan": [
+        "S-1 PSIKOLOGI"
+      ],
+      "lokasi_formasi": "6526 | Inspektorat Jenderal | Inspektorat I | Subbagian Tata Usaha",
+      "is_disabilitas": "0",
+      "jumlah": 1,
+      "usia_min": 18,
+      "usia_max": 35,
+      "jobdesc": "Melakukan pengelolaan sistem Sumber Daya Manusia (SDM) Aparatur melalui kegiatan perumusan, analisis, evaluasi, pengembangan, asistensi, konsultasi dan penyusunan saran kebijakan dalam konteks kebutuhan serta kepentingan terbaik organisasi sesuai dengan peraturan perundang-undangan dan praktik SDM professional mutakhir",
+      "penghasilan_min": 2785700,
+      "penghasilan_max": 7380850,
+      "is_butuh_str": null,
+      "persyaratan": [
+        {
+          "nama": "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+          "wajib": 1
+        },
+        {
+          "nama": "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+          "wajib": 1
+        }
+      ]
+    },
+    {
+      "id": "6d6e63b6-66bb-4a91-a0e9-70a1b1fdecef",
+      "event_id": "01a1f6d0-b9de-7098-8ffc-ea929f5ad285",
+      "nama_event": "Seleksi CASN Nasional 2026",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "jenis_pengadaan": "CPNS",
+      "jenis_formasi": "PENYANDANG DISABILITAS",
+      "periode": 1,
+      "jabatan_kode": "JP4291044",
+      "nama_jabatan": "PENELAAH TEKNIS KEBIJAKAN",
+      "nama_pendidikan": "D-IV ILMU KOMUNIKASI | D-IV HUBUNGAN MASYARAKAT | D-IV PENYIARAN | D-IV PENGELOLAAN ARSIP DAN REKAMAN INFORMASI | D-IV MANAJEMEN REKOD DAN ARSIP | D-IV MANAJEMEN KEUANGAN SEKTOR PUBLIK | D-IV ILMU HUBUNGAN MASYARAKAT | D-IV KEUANGAN PUBLIK | D-IV MANAJEMEN SUMBER DAYA MANUSIA SEKTOR PUBLIK | D-IV AKUNTANSI | D-IV KEARSIPAN | D-IV JURNALISTIK | D-IV MANAJEMEN KOMUNIKASI | D-IV AKUNTANSI PERPAJAKAN | D-IV KOMUNIKASI | D-IV KEBIJAKAN DAN MANAJEMEN PAJAK | D-IV TEKNOLOGI REKAYASA KOMPUTER | D-IV KEARSIPAN DIGITAL | D-IV LAYANAN PUBLIK | D-IV MANAJEMEN KONTRAK PEMERINTAH | D-IV TEKNOLOGI REKAYASA JARINGAN | D-IV KEARSIPAN DAN INFORMASI DIGITAL | S-1 KEBIJAKAN PUBLIK | S-1 ILMU STATISTIK | S-1 ILMU MANAJEMEN | S-1 ILMU INFORMATIKA | S-1 KOMUNIKASI DAN PENGEMBANGAN MASYARAKAT | S-1 AKUNTANSI MANAJERIAL | S-1 ILMU KOMUNIKASI BIDANG ILMU HUMAS | S-1 ADMINISTRASI NEGARA | S-1 TEKNIK INFORMATIKA | S-1 AKUNTANSI | S-1 TEKNIK KOMPUTER | S-1 ILMU KOMPUTASI | S-1 KOMUNIKASI PUBLIK | S-1 MANAJEMEN | S-1 SAINS KOMPUTASI | D-IV AKUNTANSI SEKTOR PUBLIK | D-IV ANALIS KEUANGAN | S-1 HUBUNGAN MASSA | S-1 KEBIJAKAN PENDIDIKAN | S-1 ADMINISTRASI PAJAK | S-1 KOMUNIKASI DAN PENYIARAN | S-1 ILMU INFORMASI | D-IV TEKNOLOGI REKAYASA INTERNET | S-1 TEKNIK SIPIL | S-1 PENDIDIKAN KOMPUTER | S-1 DESAIN KOMUNIKASI VISUAL | S-1 DESAIN KOMUNIKASI | S-1 ADMINISTRASI | S-1 ILMU ADMINISTRASI PUBLIK | S-1 ILMU ADMINISTRASI NEGARA | S-1 ADMINISTRASI KOMUNIKASI | S-1 ADMINISTRASI PUBLISISTIK/JURNALISTIK | S-1 PSIKOLOGI | S-1 ILMU KOMPUTER | S-1 STATISTIKA TERAPAN | S-1 ILMU KOMUNIKASI | S-1 KOMUNIKASI JURNALISTIK | S-1 KOMUNIKASI HUMAS | S-1 KOMUNIKASI PUBLISISTIK | S-1 KOMUNIKASI MASSA | S-1 PUBLISISTIK KEHUMASAN | S-1 KEARSIPAN | S-1 TEKNOLOGI INFORMASI | S-1 ILMU KOMUNIKASI/HUBUNGAN MASYARAKAT | S-1 HUBUNGAN INTERNASIONAL | S-1 AGROTEKNOLOGI | S-1 INFORMATIKA | S-1 STUDI PEMBANGUNAN | S-1 PUBLIC RELATION | S-1 ILMU AKTUARIA | S-1 ILMU STATISTIKA | S-1 PENYIARAN | S-1 ILMU KOMUNIKASI BIDANG ILMU JURNALISTIK | S-1 SAINS DATA | S-1 SAINS INFORMASI | S-1 STUDI PEMERINTAHAN | S-1 SAINS AKTUARIA | S-1 ADMINISTRASI PUBLIK | S-1 ILMU KOMUNIKASI JURNALISTIK | S-1 ILMU PEMERINTAHAN | S-1 MANAJEMEN DAN KEBIJAKAN PUBLIK | D-IV KOMUNIKASI HUBUNGAN MASYARAKAT",
+      "pendidikan_relevan": [
+        "S-1 PSIKOLOGI"
+      ],
+      "lokasi_formasi": "172 | SMA Unggul Garuda Rejang Lebong, Provinsi Bengkulu | Subbagian Tata Usaha",
+      "is_disabilitas": "1",
+      "jumlah": 1,
+      "usia_min": 18,
+      "usia_max": 35,
+      "jobdesc": "Melaksanakan penelaahan, analisis, pengkajian teknis, serta penyusunan bahan rekomendasi kebijakan dan tata kelola penyelenggaraan pendidikan unggulan, program akademik, pembinaan asrama, dan kemitraan pada SMA Unggul Garuda Baru.",
+      "penghasilan_min": 9880850,
+      "penghasilan_max": 11670350,
+      "is_butuh_str": null,
+      "persyaratan": [
+        {
+          "nama": "Hasil pindai (scan) dokumen asli sertifikat kemampuan bahasa Inggris berupa IELTS (International English Language Testing System), TOEFL iBT (Internet-Based Test), PTE Academic (Pearson Test of English Academic), atau TOEFL ITP (Institutional Testing Program), baik hasil Official Test maupun Prediction Test, yang diterbitkan oleh lembaga pendidikan dan/atau lembaga pelatihan resmi/terdaftar.",
+          "wajib": 1
+        },
+        {
+          "nama": "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+          "wajib": 1
+        },
+        {
+          "nama": "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+          "wajib": 1
+        }
+      ]
+    },
+    {
+      "id": "75de5173-8e93-4c90-b07e-320c54155fdb",
+      "event_id": "01a1f6d0-b9de-7098-8ffc-ea929f5ad285",
+      "nama_event": "Seleksi CASN Nasional 2026",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "jenis_pengadaan": "CPNS",
+      "jenis_formasi": "UMUM",
+      "periode": 1,
+      "jabatan_kode": "JP4291044",
+      "nama_jabatan": "PENELAAH TEKNIS KEBIJAKAN",
+      "nama_pendidikan": "D-IV MANAJEMEN | D-IV PEMERINTAHAN | D-IV TEKNOLOGI INFORMASI | D-IV SISTEM INFORMASI | D-IV KOMUNIKASI | D-IV INFORMATIKA | D-IV SAINS DATA TERAPAN | D-IV TEKNIK INFORMATIKA | S-1 SISTEM INFORMASI | S-1 TEKNIK INFORMATIKA | S-1 KOMUNIKASI | S-1 PEMERINTAHAN | S-1 MANAJEMEN | S-1 PSIKOLOGI | S-1 SOSIOLOGI | S-1 TEKNOLOGI INFORMASI | S-1 INFORMATIKA | S-1 SAINS DATA",
+      "pendidikan_relevan": [
+        "S-1 PSIKOLOGI"
+      ],
+      "lokasi_formasi": "4952 | Direktorat Jenderal Riset dan Pengembangan | Direktorat Bina Talenta Penelitian dan Pengembangan | Subbagian Tata Usaha",
+      "is_disabilitas": "0",
+      "jumlah": 2,
+      "usia_min": 18,
+      "usia_max": 35,
+      "jobdesc": "Melaksanakan dukungan teknis dalam rangka penyiapan bahan, penelaahan, dan",
+      "penghasilan_min": 2785700,
+      "penghasilan_max": 6700850,
+      "is_butuh_str": null,
+      "persyaratan": [
+        {
+          "nama": "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+          "wajib": 1
+        },
+        {
+          "nama": "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+          "wajib": 1
+        }
+      ]
+    },
+    {
+      "id": "7a7c4032-09b0-481d-995d-772755bc1032",
+      "event_id": "01a1f6d0-b9de-7098-8ffc-ea929f5ad285",
+      "nama_event": "Seleksi CASN Nasional 2026",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "jenis_pengadaan": "CPNS",
+      "jenis_formasi": "UMUM",
+      "periode": 1,
+      "jabatan_kode": "JP4291044",
+      "nama_jabatan": "PENELAAH TEKNIS KEBIJAKAN",
+      "nama_pendidikan": "S-1 PSIKOLOGI | S-1 ADMINISTRASI PUBLIK",
+      "pendidikan_relevan": [
+        "S-1 PSIKOLOGI"
+      ],
+      "lokasi_formasi": "6541 | Sekretariat Jenderal | Biro Umum, Hubungan Masyarakat, dan Pengadaan Barang dan Jasa | Bagian Pengadaan Barang dan Jasa | Subbagian Rumah Tangga",
+      "is_disabilitas": "0",
+      "jumlah": 1,
+      "usia_min": 18,
+      "usia_max": 35,
+      "jobdesc": "Melaksanakan dukungan teknis dalam rangka penyiapan bahan, penelaahan, dan",
+      "penghasilan_min": 2785700,
+      "penghasilan_max": 6700850,
+      "is_butuh_str": null,
+      "persyaratan": [
+        {
+          "nama": "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+          "wajib": 1
+        },
+        {
+          "nama": "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+          "wajib": 1
+        }
+      ]
+    },
+    {
+      "id": "956abd5d-3fa8-4be3-9a34-d676a33734d5",
+      "event_id": "01a1f6d0-b9de-7098-8ffc-ea929f5ad285",
+      "nama_event": "Seleksi CASN Nasional 2026",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "jenis_pengadaan": "CPNS",
+      "jenis_formasi": "UMUM",
+      "periode": 1,
+      "jabatan_kode": "JP4291044",
+      "nama_jabatan": "PENELAAH TEKNIS KEBIJAKAN",
+      "nama_pendidikan": "D-IV ILMU KOMUNIKASI | D-IV HUBUNGAN MASYARAKAT | D-IV PENYIARAN | D-IV PENGELOLAAN ARSIP DAN REKAMAN INFORMASI | D-IV MANAJEMEN REKOD DAN ARSIP | D-IV MANAJEMEN KEUANGAN SEKTOR PUBLIK | D-IV ILMU HUBUNGAN MASYARAKAT | D-IV KEUANGAN PUBLIK | D-IV MANAJEMEN SUMBER DAYA MANUSIA SEKTOR PUBLIK | D-IV AKUNTANSI | D-IV KEARSIPAN | D-IV JURNALISTIK | D-IV MANAJEMEN KOMUNIKASI | D-IV AKUNTANSI PERPAJAKAN | D-IV KOMUNIKASI | D-IV KEBIJAKAN DAN MANAJEMEN PAJAK | D-IV TEKNOLOGI REKAYASA KOMPUTER | D-IV KEARSIPAN DIGITAL | D-IV LAYANAN PUBLIK | D-IV MANAJEMEN KONTRAK PEMERINTAH | D-IV TEKNOLOGI REKAYASA JARINGAN | D-IV KEARSIPAN DAN INFORMASI DIGITAL | S-1 KEBIJAKAN PUBLIK | S-1 ILMU STATISTIK | S-1 ILMU MANAJEMEN | S-1 ILMU INFORMATIKA | S-1 KOMUNIKASI DAN PENGEMBANGAN MASYARAKAT | S-1 AKUNTANSI MANAJERIAL | S-1 ILMU KOMUNIKASI BIDANG ILMU HUMAS | S-1 ADMINISTRASI NEGARA | S-1 TEKNIK INFORMATIKA | S-1 AKUNTANSI | S-1 TEKNIK KOMPUTER | S-1 ILMU KOMPUTASI | S-1 KOMUNIKASI PUBLIK | S-1 MANAJEMEN | S-1 SAINS KOMPUTASI | D-IV AKUNTANSI SEKTOR PUBLIK | D-IV ANALIS KEUANGAN | S-1 HUBUNGAN MASSA | S-1 KEBIJAKAN PENDIDIKAN | S-1 ADMINISTRASI PAJAK | S-1 KOMUNIKASI DAN PENYIARAN | S-1 ILMU INFORMASI | D-IV TEKNOLOGI REKAYASA INTERNET | S-1 TEKNIK SIPIL | S-1 PENDIDIKAN KOMPUTER | S-1 DESAIN KOMUNIKASI VISUAL | S-1 DESAIN KOMUNIKASI | S-1 ADMINISTRASI | S-1 ILMU ADMINISTRASI PUBLIK | S-1 ILMU ADMINISTRASI NEGARA | S-1 ADMINISTRASI KOMUNIKASI | S-1 ADMINISTRASI PUBLISISTIK/JURNALISTIK | S-1 PSIKOLOGI | S-1 ILMU KOMPUTER | S-1 STATISTIKA TERAPAN | S-1 ILMU KOMUNIKASI | S-1 KOMUNIKASI JURNALISTIK | S-1 KOMUNIKASI HUMAS | S-1 KOMUNIKASI PUBLISISTIK | S-1 KOMUNIKASI MASSA | S-1 PUBLISISTIK KEHUMASAN | S-1 KEARSIPAN | S-1 TEKNOLOGI INFORMASI | S-1 ILMU KOMUNIKASI/HUBUNGAN MASYARAKAT | S-1 HUBUNGAN INTERNASIONAL | S-1 AGROTEKNOLOGI | S-1 INFORMATIKA | S-1 STUDI PEMBANGUNAN | S-1 PUBLIC RELATION | S-1 ILMU AKTUARIA | S-1 ILMU STATISTIKA | S-1 PENYIARAN | S-1 ILMU KOMUNIKASI BIDANG ILMU JURNALISTIK | S-1 SAINS DATA | S-1 SAINS INFORMASI | S-1 STUDI PEMERINTAHAN | S-1 SAINS AKTUARIA | S-1 ADMINISTRASI PUBLIK | S-1 ILMU KOMUNIKASI JURNALISTIK | S-1 ILMU PEMERINTAHAN | S-1 MANAJEMEN DAN KEBIJAKAN PUBLIK | D-IV KOMUNIKASI HUBUNGAN MASYARAKAT",
+      "pendidikan_relevan": [
+        "S-1 PSIKOLOGI"
+      ],
+      "lokasi_formasi": "168 | SMA Unggul Garuda Timor Tengah Selatan, Provinsi Nusa Tenggara Timur | Subbagian Tata Usaha",
+      "is_disabilitas": "0",
+      "jumlah": 9,
+      "usia_min": 18,
+      "usia_max": 35,
+      "jobdesc": "Melaksanakan penelaahan, analisis, pengkajian teknis, serta penyusunan bahan rekomendasi kebijakan dan tata kelola penyelenggaraan pendidikan unggulan, program akademik, pembinaan asrama, dan kemitraan pada SMA Unggul Garuda Baru.",
+      "penghasilan_min": 9880850,
+      "penghasilan_max": 11670350,
+      "is_butuh_str": null,
+      "persyaratan": [
+        {
+          "nama": "Hasil pindai (scan) dokumen asli sertifikat kemampuan bahasa Inggris berupa IELTS (International English Language Testing System), TOEFL iBT (Internet-Based Test), PTE Academic (Pearson Test of English Academic), atau TOEFL ITP (Institutional Testing Program), baik hasil Official Test maupun Prediction Test, yang diterbitkan oleh lembaga pendidikan dan/atau lembaga pelatihan resmi/terdaftar.",
+          "wajib": 1
+        },
+        {
+          "nama": "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+          "wajib": 1
+        },
+        {
+          "nama": "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+          "wajib": 1
+        }
+      ]
+    },
+    {
+      "id": "96e75de9-ed02-4ec8-a831-cf57ee347096",
+      "event_id": "01a1f6d0-b9de-7098-8ffc-ea929f5ad285",
+      "nama_event": "Seleksi CASN Nasional 2026",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "jenis_pengadaan": "CPNS",
+      "jenis_formasi": "PENYANDANG DISABILITAS",
+      "periode": 1,
+      "jabatan_kode": "JP4291044",
+      "nama_jabatan": "PENELAAH TEKNIS KEBIJAKAN",
+      "nama_pendidikan": "D-IV ILMU KOMUNIKASI | D-IV HUBUNGAN MASYARAKAT | D-IV PENYIARAN | D-IV PENGELOLAAN ARSIP DAN REKAMAN INFORMASI | D-IV MANAJEMEN REKOD DAN ARSIP | D-IV MANAJEMEN KEUANGAN SEKTOR PUBLIK | D-IV ILMU HUBUNGAN MASYARAKAT | D-IV KEUANGAN PUBLIK | D-IV MANAJEMEN SUMBER DAYA MANUSIA SEKTOR PUBLIK | D-IV AKUNTANSI | D-IV KEARSIPAN | D-IV JURNALISTIK | D-IV MANAJEMEN KOMUNIKASI | D-IV AKUNTANSI PERPAJAKAN | D-IV KOMUNIKASI | D-IV KEBIJAKAN DAN MANAJEMEN PAJAK | D-IV TEKNOLOGI REKAYASA KOMPUTER | D-IV KEARSIPAN DIGITAL | D-IV LAYANAN PUBLIK | D-IV MANAJEMEN KONTRAK PEMERINTAH | D-IV TEKNOLOGI REKAYASA JARINGAN | D-IV KEARSIPAN DAN INFORMASI DIGITAL | S-1 KEBIJAKAN PUBLIK | S-1 ILMU STATISTIK | S-1 ILMU MANAJEMEN | S-1 ILMU INFORMATIKA | S-1 KOMUNIKASI DAN PENGEMBANGAN MASYARAKAT | S-1 AKUNTANSI MANAJERIAL | S-1 ILMU KOMUNIKASI BIDANG ILMU HUMAS | S-1 ADMINISTRASI NEGARA | S-1 TEKNIK INFORMATIKA | S-1 AKUNTANSI | S-1 TEKNIK KOMPUTER | S-1 ILMU KOMPUTASI | S-1 KOMUNIKASI PUBLIK | S-1 MANAJEMEN | S-1 SAINS KOMPUTASI | D-IV AKUNTANSI SEKTOR PUBLIK | D-IV ANALIS KEUANGAN | S-1 HUBUNGAN MASSA | S-1 KEBIJAKAN PENDIDIKAN | S-1 ADMINISTRASI PAJAK | S-1 KOMUNIKASI DAN PENYIARAN | S-1 ILMU INFORMASI | D-IV TEKNOLOGI REKAYASA INTERNET | S-1 TEKNIK SIPIL | S-1 PENDIDIKAN KOMPUTER | S-1 DESAIN KOMUNIKASI VISUAL | S-1 DESAIN KOMUNIKASI | S-1 ADMINISTRASI | S-1 ILMU ADMINISTRASI PUBLIK | S-1 ILMU ADMINISTRASI NEGARA | S-1 ADMINISTRASI KOMUNIKASI | S-1 ADMINISTRASI PUBLISISTIK/JURNALISTIK | S-1 PSIKOLOGI | S-1 ILMU KOMPUTER | S-1 STATISTIKA TERAPAN | S-1 ILMU KOMUNIKASI | S-1 KOMUNIKASI JURNALISTIK | S-1 KOMUNIKASI HUMAS | S-1 KOMUNIKASI PUBLISISTIK | S-1 KOMUNIKASI MASSA | S-1 PUBLISISTIK KEHUMASAN | S-1 KEARSIPAN | S-1 TEKNOLOGI INFORMASI | S-1 ILMU KOMUNIKASI/HUBUNGAN MASYARAKAT | S-1 HUBUNGAN INTERNASIONAL | S-1 AGROTEKNOLOGI | S-1 INFORMATIKA | S-1 STUDI PEMBANGUNAN | S-1 PUBLIC RELATION | S-1 ILMU AKTUARIA | S-1 ILMU STATISTIKA | S-1 PENYIARAN | S-1 ILMU KOMUNIKASI BIDANG ILMU JURNALISTIK | S-1 SAINS DATA | S-1 SAINS INFORMASI | S-1 STUDI PEMERINTAHAN | S-1 SAINS AKTUARIA | S-1 ADMINISTRASI PUBLIK | S-1 ILMU KOMUNIKASI JURNALISTIK | S-1 ILMU PEMERINTAHAN | S-1 MANAJEMEN DAN KEBIJAKAN PUBLIK | D-IV KOMUNIKASI HUBUNGAN MASYARAKAT",
+      "pendidikan_relevan": [
+        "S-1 PSIKOLOGI"
+      ],
+      "lokasi_formasi": "170 | SMA Unggul Garuda Bulungan, Provinsi Kalimantan Utara | Subbagian Tata Usaha",
+      "is_disabilitas": "1",
+      "jumlah": 1,
+      "usia_min": 18,
+      "usia_max": 35,
+      "jobdesc": "Melaksanakan penelaahan, analisis, pengkajian teknis, serta penyusunan bahan rekomendasi kebijakan dan tata kelola penyelenggaraan pendidikan unggulan, program akademik, pembinaan asrama, dan kemitraan pada SMA Unggul Garuda Baru.",
+      "penghasilan_min": 9880850,
+      "penghasilan_max": 11670350,
+      "is_butuh_str": null,
+      "persyaratan": [
+        {
+          "nama": "Hasil pindai (scan) dokumen asli sertifikat kemampuan bahasa Inggris berupa IELTS (International English Language Testing System), TOEFL iBT (Internet-Based Test), PTE Academic (Pearson Test of English Academic), atau TOEFL ITP (Institutional Testing Program), baik hasil Official Test maupun Prediction Test, yang diterbitkan oleh lembaga pendidikan dan/atau lembaga pelatihan resmi/terdaftar.",
+          "wajib": 1
+        },
+        {
+          "nama": "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+          "wajib": 1
+        },
+        {
+          "nama": "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+          "wajib": 1
+        }
+      ]
+    },
+    {
+      "id": "ab3e3250-e9ec-4cba-a5be-8b3482c52013",
+      "event_id": "01a1f6d0-b9de-7098-8ffc-ea929f5ad285",
+      "nama_event": "Seleksi CASN Nasional 2026",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "jenis_pengadaan": "CPNS",
+      "jenis_formasi": "UMUM",
+      "periode": 1,
+      "jabatan_kode": "JF0008014",
+      "nama_jabatan": "Analis Sumber Daya Manusia Aparatur Ahli Pertama",
+      "nama_pendidikan": "S-1 TEKNIK INFORMATIKA | S-1 MANAJEMEN | S-1 PSIKOLOGI | S-1 ADMINISTRASI PUBLIK",
+      "pendidikan_relevan": [
+        "S-1 PSIKOLOGI"
+      ],
+      "lokasi_formasi": "2443 | Universitas Siliwangi | Biro Keuangan dan Umum | Bagian Umum",
+      "is_disabilitas": "0",
+      "jumlah": 1,
+      "usia_min": 18,
+      "usia_max": 35,
+      "jobdesc": "Melakukan pengelolaan sistem Sumber Daya Manusia (SDM) Aparatur melalui kegiatan perumusan, analisis, evaluasi, pengembangan, asistensi, konsultasi dan penyusunan saran kebijakan dalam konteks kebutuhan serta kepentingan terbaik organisasi sesuai dengan peraturan perundang-undangan dan praktik SDM professional mutakhir",
+      "penghasilan_min": 2785700,
+      "penghasilan_max": 7380850,
+      "is_butuh_str": null,
+      "persyaratan": [
+        {
+          "nama": "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+          "wajib": 1
+        },
+        {
+          "nama": "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+          "wajib": 1
+        }
+      ]
+    },
+    {
+      "id": "b9533818-84de-47cc-bbe9-8178ddb27a12",
+      "event_id": "01a1f6d0-b9de-7098-8ffc-ea929f5ad285",
+      "nama_event": "Seleksi CASN Nasional 2026",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "jenis_pengadaan": "CPNS",
+      "jenis_formasi": "UMUM",
+      "periode": 1,
+      "jabatan_kode": "JF0008014",
+      "nama_jabatan": "Analis Sumber Daya Manusia Aparatur Ahli Pertama",
+      "nama_pendidikan": "S-1 PSIKOLOGI",
+      "pendidikan_relevan": [
+        "S-1 PSIKOLOGI"
+      ],
+      "lokasi_formasi": "6410 | Politeknik Negeri Malang | Bagian Perencanaan, Keuangan, dan Umum",
+      "is_disabilitas": "0",
+      "jumlah": 1,
+      "usia_min": 18,
+      "usia_max": 35,
+      "jobdesc": "Melakukan pengelolaan sistem Sumber Daya Manusia (SDM) Aparatur melalui kegiatan perumusan, analisis, evaluasi, pengembangan, asistensi, konsultasi dan penyusunan saran kebijakan dalam konteks kebutuhan serta kepentingan terbaik organisasi sesuai dengan peraturan perundang-undangan dan praktik SDM professional mutakhir",
+      "penghasilan_min": 2785700,
+      "penghasilan_max": 7380850,
+      "is_butuh_str": null,
+      "persyaratan": [
+        {
+          "nama": "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+          "wajib": 1
+        },
+        {
+          "nama": "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+          "wajib": 1
+        }
+      ]
+    },
+    {
+      "id": "baa62045-f93c-40ff-862d-4fa9e16fd9b8",
+      "event_id": "01a1f6d0-b9de-7098-8ffc-ea929f5ad285",
+      "nama_event": "Seleksi CASN Nasional 2026",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "jenis_pengadaan": "CPNS",
+      "jenis_formasi": "UMUM",
+      "periode": 1,
+      "jabatan_kode": "JF0087426",
+      "nama_jabatan": "Analis Kerja Sama Ahli Pertama",
+      "nama_pendidikan": "S-1 PSIKOLOGI",
+      "pendidikan_relevan": [
+        "S-1 PSIKOLOGI"
+      ],
+      "lokasi_formasi": "3317 | Politeknik Negeri Cilacap | Unit Penunjang Akademik Pengembangan Karier dan Kewirausahaan",
+      "is_disabilitas": "0",
+      "jumlah": 1,
+      "usia_min": 18,
+      "usia_max": 35,
+      "jobdesc": "Melaksanakan kegiatan analisis dan evaluasi di bidang kerja sama dalam negeri dan luar negeri serta penyusunan rekomendasi kebijakan kerja sama.",
+      "penghasilan_min": 2785700,
+      "penghasilan_max": 7380850,
+      "is_butuh_str": null,
+      "persyaratan": [
+        {
+          "nama": "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+          "wajib": 1
+        },
+        {
+          "nama": "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+          "wajib": 1
+        }
+      ]
+    },
+    {
+      "id": "beb45d5f-5a9d-43f6-9c70-1ff52b4ea36b",
+      "event_id": "01a1f6d0-b9de-7098-8ffc-ea929f5ad285",
+      "nama_event": "Seleksi CASN Nasional 2026",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "jenis_pengadaan": "CPNS",
+      "jenis_formasi": "LULUSAN TERBAIK",
+      "periode": 1,
+      "jabatan_kode": "JP4291044",
+      "nama_jabatan": "PENELAAH TEKNIS KEBIJAKAN",
+      "nama_pendidikan": "D-IV ILMU KOMUNIKASI | D-IV HUBUNGAN MASYARAKAT | D-IV PENYIARAN | D-IV PENGELOLAAN ARSIP DAN REKAMAN INFORMASI | D-IV MANAJEMEN REKOD DAN ARSIP | D-IV MANAJEMEN KEUANGAN SEKTOR PUBLIK | D-IV ILMU HUBUNGAN MASYARAKAT | D-IV KEUANGAN PUBLIK | D-IV MANAJEMEN SUMBER DAYA MANUSIA SEKTOR PUBLIK | D-IV AKUNTANSI | D-IV KEARSIPAN | D-IV JURNALISTIK | D-IV MANAJEMEN KOMUNIKASI | D-IV AKUNTANSI PERPAJAKAN | D-IV KOMUNIKASI | D-IV KEBIJAKAN DAN MANAJEMEN PAJAK | D-IV TEKNOLOGI REKAYASA KOMPUTER | D-IV KEARSIPAN DIGITAL | D-IV LAYANAN PUBLIK | D-IV MANAJEMEN KONTRAK PEMERINTAH | D-IV TEKNOLOGI REKAYASA JARINGAN | D-IV KEARSIPAN DAN INFORMASI DIGITAL | S-1 KEBIJAKAN PUBLIK | S-1 ILMU STATISTIK | S-1 ILMU MANAJEMEN | S-1 ILMU INFORMATIKA | S-1 KOMUNIKASI DAN PENGEMBANGAN MASYARAKAT | S-1 AKUNTANSI MANAJERIAL | S-1 ILMU KOMUNIKASI BIDANG ILMU HUMAS | S-1 ADMINISTRASI NEGARA | S-1 TEKNIK INFORMATIKA | S-1 AKUNTANSI | S-1 TEKNIK KOMPUTER | S-1 ILMU KOMPUTASI | S-1 KOMUNIKASI PUBLIK | S-1 MANAJEMEN | S-1 SAINS KOMPUTASI | D-IV AKUNTANSI SEKTOR PUBLIK | D-IV ANALIS KEUANGAN | S-1 HUBUNGAN MASSA | S-1 KEBIJAKAN PENDIDIKAN | S-1 ADMINISTRASI PAJAK | S-1 KOMUNIKASI DAN PENYIARAN | S-1 ILMU INFORMASI | D-IV TEKNOLOGI REKAYASA INTERNET | S-1 TEKNIK SIPIL | S-1 PENDIDIKAN KOMPUTER | S-1 DESAIN KOMUNIKASI VISUAL | S-1 DESAIN KOMUNIKASI | S-1 ADMINISTRASI | S-1 ILMU ADMINISTRASI PUBLIK | S-1 ILMU ADMINISTRASI NEGARA | S-1 ADMINISTRASI KOMUNIKASI | S-1 ADMINISTRASI PUBLISISTIK/JURNALISTIK | S-1 PSIKOLOGI | S-1 ILMU KOMPUTER | S-1 STATISTIKA TERAPAN | S-1 ILMU KOMUNIKASI | S-1 KOMUNIKASI JURNALISTIK | S-1 KOMUNIKASI HUMAS | S-1 KOMUNIKASI PUBLISISTIK | S-1 KOMUNIKASI MASSA | S-1 PUBLISISTIK KEHUMASAN | S-1 KEARSIPAN | S-1 TEKNOLOGI INFORMASI | S-1 ILMU KOMUNIKASI/HUBUNGAN MASYARAKAT | S-1 HUBUNGAN INTERNASIONAL | S-1 AGROTEKNOLOGI | S-1 INFORMATIKA | S-1 STUDI PEMBANGUNAN | S-1 PUBLIC RELATION | S-1 ILMU AKTUARIA | S-1 ILMU STATISTIKA | S-1 PENYIARAN | S-1 ILMU KOMUNIKASI BIDANG ILMU JURNALISTIK | S-1 SAINS DATA | S-1 SAINS INFORMASI | S-1 STUDI PEMERINTAHAN | S-1 SAINS AKTUARIA | S-1 ADMINISTRASI PUBLIK | S-1 ILMU KOMUNIKASI JURNALISTIK | S-1 ILMU PEMERINTAHAN | S-1 MANAJEMEN DAN KEBIJAKAN PUBLIK | D-IV KOMUNIKASI HUBUNGAN MASYARAKAT",
+      "pendidikan_relevan": [
+        "S-1 PSIKOLOGI"
+      ],
+      "lokasi_formasi": "167 | SMA Unggul Garuda Belitung Timur, Provinsi Kepulauan Bangka Belitung | Subbagian Tata Usaha",
+      "is_disabilitas": "0",
+      "jumlah": 1,
+      "usia_min": 18,
+      "usia_max": 35,
+      "jobdesc": "Melaksanakan penelaahan, analisis, pengkajian teknis, serta penyusunan bahan rekomendasi kebijakan dan tata kelola penyelenggaraan pendidikan unggulan, program akademik, pembinaan asrama, dan kemitraan pada SMA Unggul Garuda Baru.",
+      "penghasilan_min": 9880850,
+      "penghasilan_max": 11670350,
+      "is_butuh_str": null,
+      "persyaratan": [
+        {
+          "nama": "Hasil pindai (scan) dokumen asli sertifikat kemampuan bahasa Inggris berupa IELTS (International English Language Testing System), TOEFL iBT (Internet-Based Test), PTE Academic (Pearson Test of English Academic), atau TOEFL ITP (Institutional Testing Program), baik hasil Official Test maupun Prediction Test, yang diterbitkan oleh lembaga pendidikan dan/atau lembaga pelatihan resmi/terdaftar.",
+          "wajib": 1
+        },
+        {
+          "nama": "<b>Bukti predikat lulusan terbaik (cum laude)</b>; dan <b>Bukti akreditasi</b> perguruan tinggi <b>dan</b> program studi masing-masing <b>A/Unggul</b> pada saat tanggal kelulusan dari PDDikti/BAN-PT/LAM. Seluruh dokumen digabung dalam 1 (satu) file pdf.",
+          "wajib": 1
+        },
+        {
+          "nama": "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+          "wajib": 1
+        },
+        {
+          "nama": "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+          "wajib": 1
+        }
+      ]
+    },
+    {
+      "id": "c99b1fff-ab8f-44ca-a509-eab9a6d7734d",
+      "event_id": "01a1f6d0-b9de-7098-8ffc-ea929f5ad285",
+      "nama_event": "Seleksi CASN Nasional 2026",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "jenis_pengadaan": "CPNS",
+      "jenis_formasi": "UMUM",
+      "periode": 1,
+      "jabatan_kode": "JF0008014",
+      "nama_jabatan": "Analis Sumber Daya Manusia Aparatur Ahli Pertama",
+      "nama_pendidikan": "S-1 KEBIJAKAN PUBLIK | S-1 ADMINISTRASI NEGARA | S-1 MANAJEMEN SDM | S-1 PEMERINTAHAN | S-1 MANAJEMEN | S-1 PSIKOLOGI | S-1 INFORMATIKA | S-1 MANAJEMEN PUBLIK | S-1 PENGEMBANGAN SUMBER DAYA MANUSIA | S-1 ILMU PEMERINTAHAN",
+      "pendidikan_relevan": [
+        "S-1 PSIKOLOGI"
+      ],
+      "lokasi_formasi": "6548 | Direktorat Jenderal Sains dan Teknologi | Direktorat Diseminasi dan Pemanfaatan Sains dan Teknologi | Subbagian Tata Usaha",
+      "is_disabilitas": "0",
+      "jumlah": 1,
+      "usia_min": 18,
+      "usia_max": 35,
+      "jobdesc": "Melakukan pengelolaan sistem Sumber Daya Manusia (SDM) Aparatur melalui kegiatan perumusan, analisis, evaluasi, pengembangan, asistensi, konsultasi dan penyusunan saran kebijakan dalam konteks kebutuhan serta kepentingan terbaik organisasi sesuai dengan peraturan perundang-undangan dan praktik SDM professional mutakhir",
+      "penghasilan_min": 2785700,
+      "penghasilan_max": 7380850,
+      "is_butuh_str": null,
+      "persyaratan": [
+        {
+          "nama": "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+          "wajib": 1
+        },
+        {
+          "nama": "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+          "wajib": 1
+        }
+      ]
+    },
+    {
+      "id": "d017815f-e50d-4307-b49d-901970e74c54",
+      "event_id": "01a1f6d0-b9de-7098-8ffc-ea929f5ad285",
+      "nama_event": "Seleksi CASN Nasional 2026",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "jenis_pengadaan": "CPNS",
+      "jenis_formasi": "PENYANDANG DISABILITAS",
+      "periode": 1,
+      "jabatan_kode": "JP4291044",
+      "nama_jabatan": "PENELAAH TEKNIS KEBIJAKAN",
+      "nama_pendidikan": "D-IV ILMU KOMUNIKASI | D-IV HUBUNGAN MASYARAKAT | D-IV PENYIARAN | D-IV PENGELOLAAN ARSIP DAN REKAMAN INFORMASI | D-IV MANAJEMEN REKOD DAN ARSIP | D-IV MANAJEMEN KEUANGAN SEKTOR PUBLIK | D-IV ILMU HUBUNGAN MASYARAKAT | D-IV KEUANGAN PUBLIK | D-IV MANAJEMEN SUMBER DAYA MANUSIA SEKTOR PUBLIK | D-IV AKUNTANSI | D-IV KEARSIPAN | D-IV JURNALISTIK | D-IV MANAJEMEN KOMUNIKASI | D-IV AKUNTANSI PERPAJAKAN | D-IV KOMUNIKASI | D-IV KEBIJAKAN DAN MANAJEMEN PAJAK | D-IV TEKNOLOGI REKAYASA KOMPUTER | D-IV KEARSIPAN DIGITAL | D-IV LAYANAN PUBLIK | D-IV MANAJEMEN KONTRAK PEMERINTAH | D-IV TEKNOLOGI REKAYASA JARINGAN | D-IV KEARSIPAN DAN INFORMASI DIGITAL | S-1 KEBIJAKAN PUBLIK | S-1 ILMU STATISTIK | S-1 ILMU MANAJEMEN | S-1 ILMU INFORMATIKA | S-1 KOMUNIKASI DAN PENGEMBANGAN MASYARAKAT | S-1 AKUNTANSI MANAJERIAL | S-1 ILMU KOMUNIKASI BIDANG ILMU HUMAS | S-1 ADMINISTRASI NEGARA | S-1 TEKNIK INFORMATIKA | S-1 AKUNTANSI | S-1 TEKNIK KOMPUTER | S-1 ILMU KOMPUTASI | S-1 KOMUNIKASI PUBLIK | S-1 MANAJEMEN | S-1 SAINS KOMPUTASI | D-IV AKUNTANSI SEKTOR PUBLIK | D-IV ANALIS KEUANGAN | S-1 HUBUNGAN MASSA | S-1 KEBIJAKAN PENDIDIKAN | S-1 ADMINISTRASI PAJAK | S-1 KOMUNIKASI DAN PENYIARAN | S-1 ILMU INFORMASI | D-IV TEKNOLOGI REKAYASA INTERNET | S-1 TEKNIK SIPIL | S-1 PENDIDIKAN KOMPUTER | S-1 DESAIN KOMUNIKASI VISUAL | S-1 DESAIN KOMUNIKASI | S-1 ADMINISTRASI | S-1 ILMU ADMINISTRASI PUBLIK | S-1 ILMU ADMINISTRASI NEGARA | S-1 ADMINISTRASI KOMUNIKASI | S-1 ADMINISTRASI PUBLISISTIK/JURNALISTIK | S-1 PSIKOLOGI | S-1 ILMU KOMPUTER | S-1 STATISTIKA TERAPAN | S-1 ILMU KOMUNIKASI | S-1 KOMUNIKASI JURNALISTIK | S-1 KOMUNIKASI HUMAS | S-1 KOMUNIKASI PUBLISISTIK | S-1 KOMUNIKASI MASSA | S-1 PUBLISISTIK KEHUMASAN | S-1 KEARSIPAN | S-1 TEKNOLOGI INFORMASI | S-1 ILMU KOMUNIKASI/HUBUNGAN MASYARAKAT | S-1 HUBUNGAN INTERNASIONAL | S-1 AGROTEKNOLOGI | S-1 INFORMATIKA | S-1 STUDI PEMBANGUNAN | S-1 PUBLIC RELATION | S-1 ILMU AKTUARIA | S-1 ILMU STATISTIKA | S-1 PENYIARAN | S-1 ILMU KOMUNIKASI BIDANG ILMU JURNALISTIK | S-1 SAINS DATA | S-1 SAINS INFORMASI | S-1 STUDI PEMERINTAHAN | S-1 SAINS AKTUARIA | S-1 ADMINISTRASI PUBLIK | S-1 ILMU KOMUNIKASI JURNALISTIK | S-1 ILMU PEMERINTAHAN | S-1 MANAJEMEN DAN KEBIJAKAN PUBLIK | D-IV KOMUNIKASI HUBUNGAN MASYARAKAT",
+      "pendidikan_relevan": [
+        "S-1 PSIKOLOGI"
+      ],
+      "lokasi_formasi": "167 | SMA Unggul Garuda Belitung Timur, Provinsi Kepulauan Bangka Belitung | Subbagian Tata Usaha",
+      "is_disabilitas": "1",
+      "jumlah": 1,
+      "usia_min": 18,
+      "usia_max": 35,
+      "jobdesc": "Melaksanakan penelaahan, analisis, pengkajian teknis, serta penyusunan bahan rekomendasi kebijakan dan tata kelola penyelenggaraan pendidikan unggulan, program akademik, pembinaan asrama, dan kemitraan pada SMA Unggul Garuda Baru.",
+      "penghasilan_min": 9880850,
+      "penghasilan_max": 11670350,
+      "is_butuh_str": null,
+      "persyaratan": [
+        {
+          "nama": "Hasil pindai (scan) dokumen asli sertifikat kemampuan bahasa Inggris berupa IELTS (International English Language Testing System), TOEFL iBT (Internet-Based Test), PTE Academic (Pearson Test of English Academic), atau TOEFL ITP (Institutional Testing Program), baik hasil Official Test maupun Prediction Test, yang diterbitkan oleh lembaga pendidikan dan/atau lembaga pelatihan resmi/terdaftar.",
+          "wajib": 1
+        },
+        {
+          "nama": "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+          "wajib": 1
+        },
+        {
+          "nama": "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+          "wajib": 1
+        }
+      ]
+    },
+    {
+      "id": "d35c289e-965a-4941-9025-ebd1e2336703",
+      "event_id": "01a1f6d0-b9de-7098-8ffc-ea929f5ad285",
+      "nama_event": "Seleksi CASN Nasional 2026",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "jenis_pengadaan": "CPNS",
+      "jenis_formasi": "UMUM",
+      "periode": 1,
+      "jabatan_kode": "JP4291044",
+      "nama_jabatan": "PENELAAH TEKNIS KEBIJAKAN",
+      "nama_pendidikan": "D-IV ILMU KOMUNIKASI | D-IV HUBUNGAN MASYARAKAT | D-IV PENYIARAN | D-IV PENGELOLAAN ARSIP DAN REKAMAN INFORMASI | D-IV MANAJEMEN REKOD DAN ARSIP | D-IV MANAJEMEN KEUANGAN SEKTOR PUBLIK | D-IV ILMU HUBUNGAN MASYARAKAT | D-IV KEUANGAN PUBLIK | D-IV MANAJEMEN SUMBER DAYA MANUSIA SEKTOR PUBLIK | D-IV AKUNTANSI | D-IV KEARSIPAN | D-IV JURNALISTIK | D-IV MANAJEMEN KOMUNIKASI | D-IV AKUNTANSI PERPAJAKAN | D-IV KOMUNIKASI | D-IV KEBIJAKAN DAN MANAJEMEN PAJAK | D-IV TEKNOLOGI REKAYASA KOMPUTER | D-IV KEARSIPAN DIGITAL | D-IV LAYANAN PUBLIK | D-IV MANAJEMEN KONTRAK PEMERINTAH | D-IV TEKNOLOGI REKAYASA JARINGAN | D-IV KEARSIPAN DAN INFORMASI DIGITAL | S-1 KEBIJAKAN PUBLIK | S-1 ILMU STATISTIK | S-1 ILMU MANAJEMEN | S-1 ILMU INFORMATIKA | S-1 KOMUNIKASI DAN PENGEMBANGAN MASYARAKAT | S-1 AKUNTANSI MANAJERIAL | S-1 ILMU KOMUNIKASI BIDANG ILMU HUMAS | S-1 ADMINISTRASI NEGARA | S-1 TEKNIK INFORMATIKA | S-1 AKUNTANSI | S-1 TEKNIK KOMPUTER | S-1 ILMU KOMPUTASI | S-1 KOMUNIKASI PUBLIK | S-1 MANAJEMEN | S-1 SAINS KOMPUTASI | D-IV AKUNTANSI SEKTOR PUBLIK | D-IV ANALIS KEUANGAN | S-1 HUBUNGAN MASSA | S-1 KEBIJAKAN PENDIDIKAN | S-1 ADMINISTRASI PAJAK | S-1 KOMUNIKASI DAN PENYIARAN | S-1 ILMU INFORMASI | D-IV TEKNOLOGI REKAYASA INTERNET | S-1 TEKNIK SIPIL | S-1 PENDIDIKAN KOMPUTER | S-1 DESAIN KOMUNIKASI VISUAL | S-1 DESAIN KOMUNIKASI | S-1 ADMINISTRASI | S-1 ILMU ADMINISTRASI PUBLIK | S-1 ILMU ADMINISTRASI NEGARA | S-1 ADMINISTRASI KOMUNIKASI | S-1 ADMINISTRASI PUBLISISTIK/JURNALISTIK | S-1 PSIKOLOGI | S-1 ILMU KOMPUTER | S-1 STATISTIKA TERAPAN | S-1 ILMU KOMUNIKASI | S-1 KOMUNIKASI JURNALISTIK | S-1 KOMUNIKASI HUMAS | S-1 KOMUNIKASI PUBLISISTIK | S-1 KOMUNIKASI MASSA | S-1 PUBLISISTIK KEHUMASAN | S-1 KEARSIPAN | S-1 TEKNOLOGI INFORMASI | S-1 ILMU KOMUNIKASI/HUBUNGAN MASYARAKAT | S-1 HUBUNGAN INTERNASIONAL | S-1 AGROTEKNOLOGI | S-1 INFORMATIKA | S-1 STUDI PEMBANGUNAN | S-1 PUBLIC RELATION | S-1 ILMU AKTUARIA | S-1 ILMU STATISTIKA | S-1 PENYIARAN | S-1 ILMU KOMUNIKASI BIDANG ILMU JURNALISTIK | S-1 SAINS DATA | S-1 SAINS INFORMASI | S-1 STUDI PEMERINTAHAN | S-1 SAINS AKTUARIA | S-1 ADMINISTRASI PUBLIK | S-1 ILMU KOMUNIKASI JURNALISTIK | S-1 ILMU PEMERINTAHAN | S-1 MANAJEMEN DAN KEBIJAKAN PUBLIK | D-IV KOMUNIKASI HUBUNGAN MASYARAKAT",
+      "pendidikan_relevan": [
+        "S-1 PSIKOLOGI"
+      ],
+      "lokasi_formasi": "167 | SMA Unggul Garuda Belitung Timur, Provinsi Kepulauan Bangka Belitung | Subbagian Tata Usaha",
+      "is_disabilitas": "0",
+      "jumlah": 9,
+      "usia_min": 18,
+      "usia_max": 35,
+      "jobdesc": "Melaksanakan penelaahan, analisis, pengkajian teknis, serta penyusunan bahan rekomendasi kebijakan dan tata kelola penyelenggaraan pendidikan unggulan, program akademik, pembinaan asrama, dan kemitraan pada SMA Unggul Garuda Baru.",
+      "penghasilan_min": 9880850,
+      "penghasilan_max": 11670350,
+      "is_butuh_str": null,
+      "persyaratan": [
+        {
+          "nama": "Hasil pindai (scan) dokumen asli sertifikat kemampuan bahasa Inggris berupa IELTS (International English Language Testing System), TOEFL iBT (Internet-Based Test), PTE Academic (Pearson Test of English Academic), atau TOEFL ITP (Institutional Testing Program), baik hasil Official Test maupun Prediction Test, yang diterbitkan oleh lembaga pendidikan dan/atau lembaga pelatihan resmi/terdaftar.",
+          "wajib": 1
+        },
+        {
+          "nama": "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+          "wajib": 1
+        },
+        {
+          "nama": "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+          "wajib": 1
+        }
+      ]
+    },
+    {
+      "id": "dd2b67fa-412c-4e46-86be-93def7eec0b5",
+      "event_id": "01a1f6d0-b9de-7098-8ffc-ea929f5ad285",
+      "nama_event": "Seleksi CASN Nasional 2026",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "jenis_pengadaan": "CPNS",
+      "jenis_formasi": "LULUSAN TERBAIK",
+      "periode": 1,
+      "jabatan_kode": "JP4291044",
+      "nama_jabatan": "PENELAAH TEKNIS KEBIJAKAN",
+      "nama_pendidikan": "D-IV ILMU KOMUNIKASI | D-IV HUBUNGAN MASYARAKAT | D-IV PENYIARAN | D-IV PENGELOLAAN ARSIP DAN REKAMAN INFORMASI | D-IV MANAJEMEN REKOD DAN ARSIP | D-IV MANAJEMEN KEUANGAN SEKTOR PUBLIK | D-IV ILMU HUBUNGAN MASYARAKAT | D-IV KEUANGAN PUBLIK | D-IV MANAJEMEN SUMBER DAYA MANUSIA SEKTOR PUBLIK | D-IV AKUNTANSI | D-IV KEARSIPAN | D-IV JURNALISTIK | D-IV MANAJEMEN KOMUNIKASI | D-IV AKUNTANSI PERPAJAKAN | D-IV KOMUNIKASI | D-IV KEBIJAKAN DAN MANAJEMEN PAJAK | D-IV TEKNOLOGI REKAYASA KOMPUTER | D-IV KEARSIPAN DIGITAL | D-IV LAYANAN PUBLIK | D-IV MANAJEMEN KONTRAK PEMERINTAH | D-IV TEKNOLOGI REKAYASA JARINGAN | D-IV KEARSIPAN DAN INFORMASI DIGITAL | S-1 KEBIJAKAN PUBLIK | S-1 ILMU STATISTIK | S-1 ILMU MANAJEMEN | S-1 ILMU INFORMATIKA | S-1 KOMUNIKASI DAN PENGEMBANGAN MASYARAKAT | S-1 AKUNTANSI MANAJERIAL | S-1 ILMU KOMUNIKASI BIDANG ILMU HUMAS | S-1 ADMINISTRASI NEGARA | S-1 TEKNIK INFORMATIKA | S-1 AKUNTANSI | S-1 TEKNIK KOMPUTER | S-1 ILMU KOMPUTASI | S-1 KOMUNIKASI PUBLIK | S-1 MANAJEMEN | S-1 SAINS KOMPUTASI | D-IV AKUNTANSI SEKTOR PUBLIK | D-IV ANALIS KEUANGAN | S-1 HUBUNGAN MASSA | S-1 KEBIJAKAN PENDIDIKAN | S-1 ADMINISTRASI PAJAK | S-1 KOMUNIKASI DAN PENYIARAN | S-1 ILMU INFORMASI | D-IV TEKNOLOGI REKAYASA INTERNET | S-1 TEKNIK SIPIL | S-1 PENDIDIKAN KOMPUTER | S-1 DESAIN KOMUNIKASI VISUAL | S-1 DESAIN KOMUNIKASI | S-1 ADMINISTRASI | S-1 ILMU ADMINISTRASI PUBLIK | S-1 ILMU ADMINISTRASI NEGARA | S-1 ADMINISTRASI KOMUNIKASI | S-1 ADMINISTRASI PUBLISISTIK/JURNALISTIK | S-1 PSIKOLOGI | S-1 ILMU KOMPUTER | S-1 STATISTIKA TERAPAN | S-1 ILMU KOMUNIKASI | S-1 KOMUNIKASI JURNALISTIK | S-1 KOMUNIKASI HUMAS | S-1 KOMUNIKASI PUBLISISTIK | S-1 KOMUNIKASI MASSA | S-1 PUBLISISTIK KEHUMASAN | S-1 KEARSIPAN | S-1 TEKNOLOGI INFORMASI | S-1 ILMU KOMUNIKASI/HUBUNGAN MASYARAKAT | S-1 HUBUNGAN INTERNASIONAL | S-1 AGROTEKNOLOGI | S-1 INFORMATIKA | S-1 STUDI PEMBANGUNAN | S-1 PUBLIC RELATION | S-1 ILMU AKTUARIA | S-1 ILMU STATISTIKA | S-1 PENYIARAN | S-1 ILMU KOMUNIKASI BIDANG ILMU JURNALISTIK | S-1 SAINS DATA | S-1 SAINS INFORMASI | S-1 STUDI PEMERINTAHAN | S-1 SAINS AKTUARIA | S-1 ADMINISTRASI PUBLIK | S-1 ILMU KOMUNIKASI JURNALISTIK | S-1 ILMU PEMERINTAHAN | S-1 MANAJEMEN DAN KEBIJAKAN PUBLIK | D-IV KOMUNIKASI HUBUNGAN MASYARAKAT",
+      "pendidikan_relevan": [
+        "S-1 PSIKOLOGI"
+      ],
+      "lokasi_formasi": "169 | SMA Unggul Garuda Konawe Selatan, Provinsi Sulawesi Tenggara | Subbagian Tata Usaha",
+      "is_disabilitas": "0",
+      "jumlah": 1,
+      "usia_min": 18,
+      "usia_max": 35,
+      "jobdesc": "Melaksanakan penelaahan, analisis, pengkajian teknis, serta penyusunan bahan rekomendasi kebijakan dan tata kelola penyelenggaraan pendidikan unggulan, program akademik, pembinaan asrama, dan kemitraan pada SMA Unggul Garuda Baru.",
+      "penghasilan_min": 9880850,
+      "penghasilan_max": 11670350,
+      "is_butuh_str": null,
+      "persyaratan": [
+        {
+          "nama": "Hasil pindai (scan) dokumen asli sertifikat kemampuan bahasa Inggris berupa IELTS (International English Language Testing System), TOEFL iBT (Internet-Based Test), PTE Academic (Pearson Test of English Academic), atau TOEFL ITP (Institutional Testing Program), baik hasil Official Test maupun Prediction Test, yang diterbitkan oleh lembaga pendidikan dan/atau lembaga pelatihan resmi/terdaftar.",
+          "wajib": 1
+        },
+        {
+          "nama": "<b>Bukti predikat lulusan terbaik (cum laude)</b>; dan <b>Bukti akreditasi</b> perguruan tinggi <b>dan</b> program studi masing-masing <b>A/Unggul</b> pada saat tanggal kelulusan dari PDDikti/BAN-PT/LAM. Seluruh dokumen digabung dalam 1 (satu) file pdf.",
+          "wajib": 1
+        },
+        {
+          "nama": "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+          "wajib": 1
+        },
+        {
+          "nama": "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+          "wajib": 1
+        }
+      ]
+    },
+    {
+      "id": "edc30a3a-2ed6-4a39-863e-e259dc081caa",
+      "event_id": "01a1f6d0-b9de-7098-8ffc-ea929f5ad285",
+      "nama_event": "Seleksi CASN Nasional 2026",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "jenis_pengadaan": "CPNS",
+      "jenis_formasi": "PENYANDANG DISABILITAS",
+      "periode": 1,
+      "jabatan_kode": "JP4291044",
+      "nama_jabatan": "PENELAAH TEKNIS KEBIJAKAN",
+      "nama_pendidikan": "D-IV ILMU KOMUNIKASI | D-IV HUBUNGAN MASYARAKAT | D-IV PENYIARAN | D-IV PENGELOLAAN ARSIP DAN REKAMAN INFORMASI | D-IV MANAJEMEN REKOD DAN ARSIP | D-IV MANAJEMEN KEUANGAN SEKTOR PUBLIK | D-IV ILMU HUBUNGAN MASYARAKAT | D-IV KEUANGAN PUBLIK | D-IV MANAJEMEN SUMBER DAYA MANUSIA SEKTOR PUBLIK | D-IV AKUNTANSI | D-IV KEARSIPAN | D-IV JURNALISTIK | D-IV MANAJEMEN KOMUNIKASI | D-IV AKUNTANSI PERPAJAKAN | D-IV KOMUNIKASI | D-IV KEBIJAKAN DAN MANAJEMEN PAJAK | D-IV TEKNOLOGI REKAYASA KOMPUTER | D-IV KEARSIPAN DIGITAL | D-IV LAYANAN PUBLIK | D-IV MANAJEMEN KONTRAK PEMERINTAH | D-IV TEKNOLOGI REKAYASA JARINGAN | D-IV KEARSIPAN DAN INFORMASI DIGITAL | S-1 KEBIJAKAN PUBLIK | S-1 ILMU STATISTIK | S-1 ILMU MANAJEMEN | S-1 ILMU INFORMATIKA | S-1 KOMUNIKASI DAN PENGEMBANGAN MASYARAKAT | S-1 AKUNTANSI MANAJERIAL | S-1 ILMU KOMUNIKASI BIDANG ILMU HUMAS | S-1 ADMINISTRASI NEGARA | S-1 TEKNIK INFORMATIKA | S-1 AKUNTANSI | S-1 TEKNIK KOMPUTER | S-1 ILMU KOMPUTASI | S-1 KOMUNIKASI PUBLIK | S-1 MANAJEMEN | S-1 SAINS KOMPUTASI | D-IV AKUNTANSI SEKTOR PUBLIK | D-IV ANALIS KEUANGAN | S-1 HUBUNGAN MASSA | S-1 KEBIJAKAN PENDIDIKAN | S-1 ADMINISTRASI PAJAK | S-1 KOMUNIKASI DAN PENYIARAN | S-1 ILMU INFORMASI | D-IV TEKNOLOGI REKAYASA INTERNET | S-1 TEKNIK SIPIL | S-1 PENDIDIKAN KOMPUTER | S-1 DESAIN KOMUNIKASI VISUAL | S-1 DESAIN KOMUNIKASI | S-1 ADMINISTRASI | S-1 ILMU ADMINISTRASI PUBLIK | S-1 ILMU ADMINISTRASI NEGARA | S-1 ADMINISTRASI KOMUNIKASI | S-1 ADMINISTRASI PUBLISISTIK/JURNALISTIK | S-1 PSIKOLOGI | S-1 ILMU KOMPUTER | S-1 STATISTIKA TERAPAN | S-1 ILMU KOMUNIKASI | S-1 KOMUNIKASI JURNALISTIK | S-1 KOMUNIKASI HUMAS | S-1 KOMUNIKASI PUBLISISTIK | S-1 KOMUNIKASI MASSA | S-1 PUBLISISTIK KEHUMASAN | S-1 KEARSIPAN | S-1 TEKNOLOGI INFORMASI | S-1 ILMU KOMUNIKASI/HUBUNGAN MASYARAKAT | S-1 HUBUNGAN INTERNASIONAL | S-1 AGROTEKNOLOGI | S-1 INFORMATIKA | S-1 STUDI PEMBANGUNAN | S-1 PUBLIC RELATION | S-1 ILMU AKTUARIA | S-1 ILMU STATISTIKA | S-1 PENYIARAN | S-1 ILMU KOMUNIKASI BIDANG ILMU JURNALISTIK | S-1 SAINS DATA | S-1 SAINS INFORMASI | S-1 STUDI PEMERINTAHAN | S-1 SAINS AKTUARIA | S-1 ADMINISTRASI PUBLIK | S-1 ILMU KOMUNIKASI JURNALISTIK | S-1 ILMU PEMERINTAHAN | S-1 MANAJEMEN DAN KEBIJAKAN PUBLIK | D-IV KOMUNIKASI HUBUNGAN MASYARAKAT",
+      "pendidikan_relevan": [
+        "S-1 PSIKOLOGI"
+      ],
+      "lokasi_formasi": "171 | SMA Unggul Garuda Manokwari, Provinsi Papua Barat | Subbagian Tata Usaha",
+      "is_disabilitas": "1",
+      "jumlah": 1,
+      "usia_min": 18,
+      "usia_max": 35,
+      "jobdesc": "Melaksanakan penelaahan, analisis, pengkajian teknis, serta penyusunan bahan rekomendasi kebijakan dan tata kelola penyelenggaraan pendidikan unggulan, program akademik, pembinaan asrama, dan kemitraan pada SMA Unggul Garuda Baru.",
+      "penghasilan_min": 9880850,
+      "penghasilan_max": 11670350,
+      "is_butuh_str": null,
+      "persyaratan": [
+        {
+          "nama": "Hasil pindai (scan) dokumen asli sertifikat kemampuan bahasa Inggris berupa IELTS (International English Language Testing System), TOEFL iBT (Internet-Based Test), PTE Academic (Pearson Test of English Academic), atau TOEFL ITP (Institutional Testing Program), baik hasil Official Test maupun Prediction Test, yang diterbitkan oleh lembaga pendidikan dan/atau lembaga pelatihan resmi/terdaftar.",
+          "wajib": 1
+        },
+        {
+          "nama": "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
+          "wajib": 1
+        },
+        {
+          "nama": "Scan berwarna Surat Lamaran dan Pernyataan yang dihasilkan dan diunduh dari laman SSCASN ditandatangani oleh pelamar menggunakan tanda tangan basah atau tanda tangan elektronik, serta dibubuhi meterai tempel atau meterai elektronik (e-meterai) Rp. 10.000,-;",
+          "wajib": 1
+        }
+      ]
+    },
+    {
+      "id": "ff124ea0-8cc1-4d15-b1bf-972232c8897c",
+      "event_id": "01a1f6d0-b9de-7098-8ffc-ea929f5ad285",
+      "nama_event": "Seleksi CASN Nasional 2026",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "jenis_pengadaan": "CPNS",
+      "jenis_formasi": "UMUM",
+      "periode": 1,
+      "jabatan_kode": "JP4291044",
+      "nama_jabatan": "PENELAAH TEKNIS KEBIJAKAN",
+      "nama_pendidikan": "D-IV ILMU KOMUNIKASI | D-IV HUBUNGAN MASYARAKAT | D-IV PENYIARAN | D-IV PENGELOLAAN ARSIP DAN REKAMAN INFORMASI | D-IV MANAJEMEN REKOD DAN ARSIP | D-IV MANAJEMEN KEUANGAN SEKTOR PUBLIK | D-IV ILMU HUBUNGAN MASYARAKAT | D-IV KEUANGAN PUBLIK | D-IV MANAJEMEN SUMBER DAYA MANUSIA SEKTOR PUBLIK | D-IV AKUNTANSI | D-IV KEARSIPAN | D-IV JURNALISTIK | D-IV MANAJEMEN KOMUNIKASI | D-IV AKUNTANSI PERPAJAKAN | D-IV KOMUNIKASI | D-IV KEBIJAKAN DAN MANAJEMEN PAJAK | D-IV TEKNOLOGI REKAYASA KOMPUTER | D-IV KEARSIPAN DIGITAL | D-IV LAYANAN PUBLIK | D-IV MANAJEMEN KONTRAK PEMERINTAH | D-IV TEKNOLOGI REKAYASA JARINGAN | D-IV KEARSIPAN DAN INFORMASI DIGITAL | S-1 KEBIJAKAN PUBLIK | S-1 ILMU STATISTIK | S-1 ILMU MANAJEMEN | S-1 ILMU INFORMATIKA | S-1 KOMUNIKASI DAN PENGEMBANGAN MASYARAKAT | S-1 AKUNTANSI MANAJERIAL | S-1 ILMU KOMUNIKASI BIDANG ILMU HUMAS | S-1 ADMINISTRASI NEGARA | S-1 TEKNIK INFORMATIKA | S-1 AKUNTANSI | S-1 TEKNIK KOMPUTER | S-1 ILMU KOMPUTASI | S-1 KOMUNIKASI PUBLIK | S-1 MANAJEMEN | S-1 SAINS KOMPUTASI | D-IV AKUNTANSI SEKTOR PUBLIK | D-IV ANALIS KEUANGAN | S-1 HUBUNGAN MASSA | S-1 KEBIJAKAN PENDIDIKAN | S-1 ADMINISTRASI PAJAK | S-1 KOMUNIKASI DAN PENYIARAN | S-1 ILMU INFORMASI | D-IV TEKNOLOGI REKAYASA INTERNET | S-1 TEKNIK SIPIL | S-1 PENDIDIKAN KOMPUTER | S-1 DESAIN KOMUNIKASI VISUAL | S-1 DESAIN KOMUNIKASI | S-1 ADMINISTRASI | S-1 ILMU ADMINISTRASI PUBLIK | S-1 ILMU ADMINISTRASI NEGARA | S-1 ADMINISTRASI KOMUNIKASI | S-1 ADMINISTRASI PUBLISISTIK/JURNALISTIK | S-1 PSIKOLOGI | S-1 ILMU KOMPUTER | S-1 STATISTIKA TERAPAN | S-1 ILMU KOMUNIKASI | S-1 KOMUNIKASI JURNALISTIK | S-1 KOMUNIKASI HUMAS | S-1 KOMUNIKASI PUBLISISTIK | S-1 KOMUNIKASI MASSA | S-1 PUBLISISTIK KEHUMASAN | S-1 KEARSIPAN | S-1 TEKNOLOGI INFORMASI | S-1 ILMU KOMUNIKASI/HUBUNGAN MASYARAKAT | S-1 HUBUNGAN INTERNASIONAL | S-1 AGROTEKNOLOGI | S-1 INFORMATIKA | S-1 STUDI PEMBANGUNAN | S-1 PUBLIC RELATION | S-1 ILMU AKTUARIA | S-1 ILMU STATISTIKA | S-1 PENYIARAN | S-1 ILMU KOMUNIKASI BIDANG ILMU JURNALISTIK | S-1 SAINS DATA | S-1 SAINS INFORMASI | S-1 STUDI PEMERINTAHAN | S-1 SAINS AKTUARIA | S-1 ADMINISTRASI PUBLIK | S-1 ILMU KOMUNIKASI JURNALISTIK | S-1 ILMU PEMERINTAHAN | S-1 MANAJEMEN DAN KEBIJAKAN PUBLIK | D-IV KOMUNIKASI HUBUNGAN MASYARAKAT",
+      "pendidikan_relevan": [
+        "S-1 PSIKOLOGI"
+      ],
+      "lokasi_formasi": "172 | SMA Unggul Garuda Rejang Lebong, Provinsi Bengkulu | Subbagian Tata Usaha",
+      "is_disabilitas": "0",
+      "jumlah": 9,
+      "usia_min": 18,
+      "usia_max": 35,
+      "jobdesc": "Melaksanakan penelaahan, analisis, pengkajian teknis, serta penyusunan bahan rekomendasi kebijakan dan tata kelola penyelenggaraan pendidikan unggulan, program akademik, pembinaan asrama, dan kemitraan pada SMA Unggul Garuda Baru.",
+      "penghasilan_min": 9880850,
+      "penghasilan_max": 11670350,
+      "is_butuh_str": null,
+      "persyaratan": [
+        {
+          "nama": "Hasil pindai (scan) dokumen asli sertifikat kemampuan bahasa Inggris berupa IELTS (International English Language Testing System), TOEFL iBT (Internet-Based Test), PTE Academic (Pearson Test of English Academic), atau TOEFL ITP (Institutional Testing Program), baik hasil Official Test maupun Prediction Test, yang diterbitkan oleh lembaga pendidikan dan/atau lembaga pelatihan resmi/terdaftar.",
+          "wajib": 1
         },
         {
           "nama": "Transkrip nilai asli (bukan hasil legalisir) yang memuat informasi Indeks Prestasi Kumulatif (IPK) atau nilai bagi lulusan SMA/sederajat. Bagi pelamar lulusan perguruan tinggi dalam negeri, wajib melampirkan sertifikat atau tangkapan layar (screen capture) akreditasi perguruan tinggi dan/atau program studi pada saat tanggal kelulusan dari BAN-PT/PDDikti//LAM. Bagi pelamar lulusan perguruan tinggi luar negeri, wajib melampirkan surat penyetaraan ijazah dan konversi nilai IPK yang diterbitkan oleh kementerian yang membidangi pendidikan tinggi. Seluruh dokumen digabung dalam 1 (satu) dokumen (Scan berwarna).",
